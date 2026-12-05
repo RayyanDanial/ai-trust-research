@@ -1,0 +1,1400 @@
+{"q": 0, "method": "bm25", "type": "precise", "title": "Titanic", "rank": 1, "info": ""}
+{"q": 0, "method": "bm25_stem", "type": "precise", "title": "Titanic", "rank": 1, "info": ""}
+{"q": 1, "method": "bm25", "type": "no_names", "title": "Titanic", "rank": null, "info": ""}
+{"q": 1, "method": "bm25_stem", "type": "no_names", "title": "Titanic", "rank": null, "info": ""}
+{"q": 2, "method": "bm25", "type": "wrong_detail", "title": "Titanic", "rank": null, "info": ""}
+{"q": 2, "method": "bm25_stem", "type": "wrong_detail", "title": "Titanic", "rank": null, "info": ""}
+{"q": 3, "method": "bm25", "type": "vibe", "title": "Titanic", "rank": null, "info": ""}
+{"q": 3, "method": "bm25_stem", "type": "vibe", "title": "Titanic", "rank": null, "info": ""}
+{"q": 4, "method": "bm25", "type": "precise", "title": "Jurassic Park", "rank": 2, "info": ""}
+{"q": 4, "method": "bm25_stem", "type": "precise", "title": "Jurassic Park", "rank": 2, "info": ""}
+{"q": 5, "method": "bm25", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": ""}
+{"q": 5, "method": "bm25_stem", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": ""}
+{"q": 6, "method": "bm25", "type": "wrong_detail", "title": "Jurassic Park", "rank": 1, "info": ""}
+{"q": 6, "method": "bm25_stem", "type": "wrong_detail", "title": "Jurassic Park", "rank": 1, "info": ""}
+{"q": 7, "method": "bm25", "type": "vibe", "title": "Jurassic Park", "rank": 4, "info": ""}
+{"q": 7, "method": "bm25_stem", "type": "vibe", "title": "Jurassic Park", "rank": 3, "info": ""}
+{"q": 8, "method": "bm25", "type": "precise", "title": "The Matrix", "rank": 1, "info": ""}
+{"q": 8, "method": "bm25_stem", "type": "precise", "title": "The Matrix", "rank": 1, "info": ""}
+{"q": 9, "method": "bm25", "type": "no_names", "title": "The Matrix", "rank": 1, "info": ""}
+{"q": 9, "method": "bm25_stem", "type": "no_names", "title": "The Matrix", "rank": 1, "info": ""}
+{"q": 10, "method": "bm25", "type": "wrong_detail", "title": "The Matrix", "rank": 3, "info": ""}
+{"q": 10, "method": "bm25_stem", "type": "wrong_detail", "title": "The Matrix", "rank": 3, "info": ""}
+{"q": 11, "method": "bm25", "type": "vibe", "title": "The Matrix", "rank": 6, "info": ""}
+{"q": 11, "method": "bm25_stem", "type": "vibe", "title": "The Matrix", "rank": null, "info": ""}
+{"q": 12, "method": "bm25", "type": "precise", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 12, "method": "bm25_stem", "type": "precise", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 13, "method": "bm25", "type": "no_names", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 13, "method": "bm25_stem", "type": "no_names", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 14, "method": "bm25", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 14, "method": "bm25_stem", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": ""}
+{"q": 15, "method": "bm25", "type": "vibe", "title": "Toy Story", "rank": null, "info": ""}
+{"q": 15, "method": "bm25_stem", "type": "vibe", "title": "Toy Story", "rank": null, "info": ""}
+{"q": 16, "method": "bm25", "type": "precise", "title": "The Lion King", "rank": 1, "info": ""}
+{"q": 16, "method": "bm25_stem", "type": "precise", "title": "The Lion King", "rank": 1, "info": ""}
+{"q": 17, "method": "bm25", "type": "no_names", "title": "The Lion King", "rank": null, "info": ""}
+{"q": 17, "method": "bm25_stem", "type": "no_names", "title": "The Lion King", "rank": 12, "info": ""}
+{"q": 18, "method": "bm25", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": ""}
+{"q": 18, "method": "bm25_stem", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": ""}
+{"q": 19, "method": "bm25", "type": "vibe", "title": "The Lion King", "rank": 1, "info": ""}
+{"q": 19, "method": "bm25_stem", "type": "vibe", "title": "The Lion King", "rank": 1, "info": ""}
+{"q": 20, "method": "bm25", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": ""}
+{"q": 20, "method": "bm25_stem", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": ""}
+{"q": 21, "method": "bm25", "type": "no_names", "title": "Finding Nemo", "rank": 2, "info": ""}
+{"q": 21, "method": "bm25_stem", "type": "no_names", "title": "Finding Nemo", "rank": 3, "info": ""}
+{"q": 22, "method": "bm25", "type": "wrong_detail", "title": "Finding Nemo", "rank": 1, "info": ""}
+{"q": 22, "method": "bm25_stem", "type": "wrong_detail", "title": "Finding Nemo", "rank": 2, "info": ""}
+{"q": 23, "method": "bm25", "type": "vibe", "title": "Finding Nemo", "rank": 3, "info": ""}
+{"q": 23, "method": "bm25_stem", "type": "vibe", "title": "Finding Nemo", "rank": 4, "info": ""}
+{"q": 24, "method": "bm25", "type": "precise", "title": "Jaws", "rank": 1, "info": ""}
+{"q": 24, "method": "bm25_stem", "type": "precise", "title": "Jaws", "rank": 1, "info": ""}
+{"q": 25, "method": "bm25", "type": "no_names", "title": "Jaws", "rank": 2, "info": ""}
+{"q": 25, "method": "bm25_stem", "type": "no_names", "title": "Jaws", "rank": 1, "info": ""}
+{"q": 26, "method": "bm25", "type": "wrong_detail", "title": "Jaws", "rank": 3, "info": ""}
+{"q": 26, "method": "bm25_stem", "type": "wrong_detail", "title": "Jaws", "rank": 2, "info": ""}
+{"q": 27, "method": "bm25", "type": "vibe", "title": "Jaws", "rank": null, "info": ""}
+{"q": 27, "method": "bm25_stem", "type": "vibe", "title": "Jaws", "rank": null, "info": ""}
+{"q": 28, "method": "bm25", "type": "precise", "title": "Back to the Future", "rank": 3, "info": ""}
+{"q": 28, "method": "bm25_stem", "type": "precise", "title": "Back to the Future", "rank": 3, "info": ""}
+{"q": 29, "method": "bm25", "type": "no_names", "title": "Back to the Future", "rank": 10, "info": ""}
+{"q": 29, "method": "bm25_stem", "type": "no_names", "title": "Back to the Future", "rank": 5, "info": ""}
+{"q": 30, "method": "bm25", "type": "wrong_detail", "title": "Back to the Future", "rank": null, "info": ""}
+{"q": 30, "method": "bm25_stem", "type": "wrong_detail", "title": "Back to the Future", "rank": null, "info": ""}
+{"q": 31, "method": "bm25", "type": "vibe", "title": "Back to the Future", "rank": null, "info": ""}
+{"q": 31, "method": "bm25_stem", "type": "vibe", "title": "Back to the Future", "rank": null, "info": ""}
+{"q": 32, "method": "bm25", "type": "precise", "title": "Groundhog Day", "rank": 1, "info": ""}
+{"q": 32, "method": "bm25_stem", "type": "precise", "title": "Groundhog Day", "rank": 1, "info": ""}
+{"q": 33, "method": "bm25", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": ""}
+{"q": 33, "method": "bm25_stem", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": ""}
+{"q": 34, "method": "bm25", "type": "wrong_detail", "title": "Groundhog Day", "rank": null, "info": ""}
+{"q": 34, "method": "bm25_stem", "type": "wrong_detail", "title": "Groundhog Day", "rank": 18, "info": ""}
+{"q": 35, "method": "bm25", "type": "vibe", "title": "Groundhog Day", "rank": 16, "info": ""}
+{"q": 35, "method": "bm25_stem", "type": "vibe", "title": "Groundhog Day", "rank": 19, "info": ""}
+{"q": 36, "method": "bm25", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": ""}
+{"q": 36, "method": "bm25_stem", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": ""}
+{"q": 37, "method": "bm25", "type": "no_names", "title": "The Shawshank Redemption", "rank": 3, "info": ""}
+{"q": 37, "method": "bm25_stem", "type": "no_names", "title": "The Shawshank Redemption", "rank": 11, "info": ""}
+{"q": 38, "method": "bm25", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": null, "info": ""}
+{"q": 38, "method": "bm25_stem", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": null, "info": ""}
+{"q": 39, "method": "bm25", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": ""}
+{"q": 39, "method": "bm25_stem", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": ""}
+{"q": 40, "method": "bm25", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": ""}
+{"q": 40, "method": "bm25_stem", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": ""}
+{"q": 41, "method": "bm25", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": ""}
+{"q": 41, "method": "bm25_stem", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": ""}
+{"q": 42, "method": "bm25", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": ""}
+{"q": 42, "method": "bm25_stem", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": ""}
+{"q": 43, "method": "bm25", "type": "vibe", "title": "Forrest Gump", "rank": 4, "info": ""}
+{"q": 43, "method": "bm25_stem", "type": "vibe", "title": "Forrest Gump", "rank": 7, "info": ""}
+{"q": 44, "method": "bm25", "type": "precise", "title": "Inception", "rank": 1, "info": ""}
+{"q": 44, "method": "bm25_stem", "type": "precise", "title": "Inception", "rank": 1, "info": ""}
+{"q": 45, "method": "bm25", "type": "no_names", "title": "Inception", "rank": null, "info": ""}
+{"q": 45, "method": "bm25_stem", "type": "no_names", "title": "Inception", "rank": 4, "info": ""}
+{"q": 46, "method": "bm25", "type": "wrong_detail", "title": "Inception", "rank": null, "info": ""}
+{"q": 46, "method": "bm25_stem", "type": "wrong_detail", "title": "Inception", "rank": null, "info": ""}
+{"q": 47, "method": "bm25", "type": "vibe", "title": "Inception", "rank": null, "info": ""}
+{"q": 47, "method": "bm25_stem", "type": "vibe", "title": "Inception", "rank": null, "info": ""}
+{"q": 48, "method": "bm25", "type": "precise", "title": "Avatar", "rank": 1, "info": ""}
+{"q": 48, "method": "bm25_stem", "type": "precise", "title": "Avatar", "rank": 1, "info": ""}
+{"q": 49, "method": "bm25", "type": "no_names", "title": "Avatar", "rank": null, "info": ""}
+{"q": 49, "method": "bm25_stem", "type": "no_names", "title": "Avatar", "rank": 14, "info": ""}
+{"q": 50, "method": "bm25", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": ""}
+{"q": 50, "method": "bm25_stem", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": ""}
+{"q": 51, "method": "bm25", "type": "vibe", "title": "Avatar", "rank": null, "info": ""}
+{"q": 51, "method": "bm25_stem", "type": "vibe", "title": "Avatar", "rank": null, "info": ""}
+{"q": 52, "method": "bm25", "type": "precise", "title": "The Godfather", "rank": 1, "info": ""}
+{"q": 52, "method": "bm25_stem", "type": "precise", "title": "The Godfather", "rank": 1, "info": ""}
+{"q": 53, "method": "bm25", "type": "no_names", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 53, "method": "bm25_stem", "type": "no_names", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 54, "method": "bm25", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 54, "method": "bm25_stem", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 55, "method": "bm25", "type": "vibe", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 55, "method": "bm25_stem", "type": "vibe", "title": "The Godfather", "rank": null, "info": ""}
+{"q": 56, "method": "bm25", "type": "precise", "title": "Home Alone", "rank": 1, "info": ""}
+{"q": 56, "method": "bm25_stem", "type": "precise", "title": "Home Alone", "rank": 1, "info": ""}
+{"q": 57, "method": "bm25", "type": "no_names", "title": "Home Alone", "rank": 1, "info": ""}
+{"q": 57, "method": "bm25_stem", "type": "no_names", "title": "Home Alone", "rank": 1, "info": ""}
+{"q": 58, "method": "bm25", "type": "wrong_detail", "title": "Home Alone", "rank": 6, "info": ""}
+{"q": 58, "method": "bm25_stem", "type": "wrong_detail", "title": "Home Alone", "rank": 10, "info": ""}
+{"q": 59, "method": "bm25", "type": "vibe", "title": "Home Alone", "rank": null, "info": ""}
+{"q": 59, "method": "bm25_stem", "type": "vibe", "title": "Home Alone", "rank": null, "info": ""}
+{"q": 60, "method": "bm25", "type": "precise", "title": "Up", "rank": 1, "info": ""}
+{"q": 60, "method": "bm25_stem", "type": "precise", "title": "Up", "rank": 1, "info": ""}
+{"q": 61, "method": "bm25", "type": "no_names", "title": "Up", "rank": 1, "info": ""}
+{"q": 61, "method": "bm25_stem", "type": "no_names", "title": "Up", "rank": 2, "info": ""}
+{"q": 62, "method": "bm25", "type": "wrong_detail", "title": "Up", "rank": 1, "info": ""}
+{"q": 62, "method": "bm25_stem", "type": "wrong_detail", "title": "Up", "rank": 2, "info": ""}
+{"q": 63, "method": "bm25", "type": "vibe", "title": "Up", "rank": null, "info": ""}
+{"q": 63, "method": "bm25_stem", "type": "vibe", "title": "Up", "rank": null, "info": ""}
+{"q": 64, "method": "bm25", "type": "precise", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 64, "method": "bm25_stem", "type": "precise", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 65, "method": "bm25", "type": "no_names", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 65, "method": "bm25_stem", "type": "no_names", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 66, "method": "bm25", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 66, "method": "bm25_stem", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": ""}
+{"q": 67, "method": "bm25", "type": "vibe", "title": "Frozen", "rank": null, "info": ""}
+{"q": 67, "method": "bm25_stem", "type": "vibe", "title": "Frozen", "rank": null, "info": ""}
+{"q": 68, "method": "bm25", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": ""}
+{"q": 68, "method": "bm25_stem", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": ""}
+{"q": 69, "method": "bm25", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": ""}
+{"q": 69, "method": "bm25_stem", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": ""}
+{"q": 70, "method": "bm25", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 4, "info": ""}
+{"q": 70, "method": "bm25_stem", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 2, "info": ""}
+{"q": 71, "method": "bm25", "type": "vibe", "title": "The Silence of the Lambs", "rank": null, "info": ""}
+{"q": 71, "method": "bm25_stem", "type": "vibe", "title": "The Silence of the Lambs", "rank": null, "info": ""}
+{"q": 72, "method": "bm25", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": ""}
+{"q": 72, "method": "bm25_stem", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": ""}
+{"q": 73, "method": "bm25", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 2, "info": ""}
+{"q": 73, "method": "bm25_stem", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": ""}
+{"q": 74, "method": "bm25", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": ""}
+{"q": 74, "method": "bm25_stem", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": ""}
+{"q": 75, "method": "bm25", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": ""}
+{"q": 75, "method": "bm25_stem", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": ""}
+{"q": 76, "method": "bm25", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 76, "method": "bm25_stem", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 77, "method": "bm25", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 77, "method": "bm25_stem", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 78, "method": "bm25", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 78, "method": "bm25_stem", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": ""}
+{"q": 79, "method": "bm25", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": ""}
+{"q": 79, "method": "bm25_stem", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": ""}
+{"q": 80, "method": "bm25", "type": "precise", "title": "The Wizard of Oz", "rank": 2, "info": ""}
+{"q": 80, "method": "bm25_stem", "type": "precise", "title": "The Wizard of Oz", "rank": 3, "info": ""}
+{"q": 81, "method": "bm25", "type": "no_names", "title": "The Wizard of Oz", "rank": 4, "info": ""}
+{"q": 81, "method": "bm25_stem", "type": "no_names", "title": "The Wizard of Oz", "rank": 3, "info": ""}
+{"q": 82, "method": "bm25", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 4, "info": ""}
+{"q": 82, "method": "bm25_stem", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 4, "info": ""}
+{"q": 83, "method": "bm25", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": ""}
+{"q": 83, "method": "bm25_stem", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": ""}
+{"q": 84, "method": "bm25", "type": "precise", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 84, "method": "bm25_stem", "type": "precise", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 85, "method": "bm25", "type": "no_names", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 85, "method": "bm25_stem", "type": "no_names", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 86, "method": "bm25", "type": "wrong_detail", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 86, "method": "bm25_stem", "type": "wrong_detail", "title": "Psycho", "rank": 1, "info": ""}
+{"q": 87, "method": "bm25", "type": "vibe", "title": "Psycho", "rank": null, "info": ""}
+{"q": 87, "method": "bm25_stem", "type": "vibe", "title": "Psycho", "rank": null, "info": ""}
+{"q": 88, "method": "bm25", "type": "precise", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 88, "method": "bm25_stem", "type": "precise", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 89, "method": "bm25", "type": "no_names", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 89, "method": "bm25_stem", "type": "no_names", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 90, "method": "bm25", "type": "wrong_detail", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 90, "method": "bm25_stem", "type": "wrong_detail", "title": "Ratatouille", "rank": 1, "info": ""}
+{"q": 91, "method": "bm25", "type": "vibe", "title": "Ratatouille", "rank": null, "info": ""}
+{"q": 91, "method": "bm25_stem", "type": "vibe", "title": "Ratatouille", "rank": null, "info": ""}
+{"q": 92, "method": "bm25", "type": "precise", "title": "WALL-E", "rank": 1, "info": ""}
+{"q": 92, "method": "bm25_stem", "type": "precise", "title": "WALL-E", "rank": 1, "info": ""}
+{"q": 93, "method": "bm25", "type": "no_names", "title": "WALL-E", "rank": 1, "info": ""}
+{"q": 93, "method": "bm25_stem", "type": "no_names", "title": "WALL-E", "rank": 1, "info": ""}
+{"q": 94, "method": "bm25", "type": "wrong_detail", "title": "WALL-E", "rank": null, "info": ""}
+{"q": 94, "method": "bm25_stem", "type": "wrong_detail", "title": "WALL-E", "rank": 2, "info": ""}
+{"q": 95, "method": "bm25", "type": "vibe", "title": "WALL-E", "rank": null, "info": ""}
+{"q": 95, "method": "bm25_stem", "type": "vibe", "title": "WALL-E", "rank": null, "info": ""}
+{"q": 96, "method": "bm25", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": ""}
+{"q": 96, "method": "bm25_stem", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": ""}
+{"q": 97, "method": "bm25", "type": "no_names", "title": "The Sixth Sense", "rank": 2, "info": ""}
+{"q": 97, "method": "bm25_stem", "type": "no_names", "title": "The Sixth Sense", "rank": 1, "info": ""}
+{"q": 98, "method": "bm25", "type": "wrong_detail", "title": "The Sixth Sense", "rank": null, "info": ""}
+{"q": 98, "method": "bm25_stem", "type": "wrong_detail", "title": "The Sixth Sense", "rank": null, "info": ""}
+{"q": 99, "method": "bm25", "type": "vibe", "title": "The Sixth Sense", "rank": null, "info": ""}
+{"q": 99, "method": "bm25_stem", "type": "vibe", "title": "The Sixth Sense", "rank": null, "info": ""}
+{"q": 100, "method": "bm25", "type": "precise", "title": "Gravity", "rank": 2, "info": ""}
+{"q": 100, "method": "bm25_stem", "type": "precise", "title": "Gravity", "rank": 1, "info": ""}
+{"q": 101, "method": "bm25", "type": "no_names", "title": "Gravity", "rank": 2, "info": ""}
+{"q": 101, "method": "bm25_stem", "type": "no_names", "title": "Gravity", "rank": 2, "info": ""}
+{"q": 102, "method": "bm25", "type": "wrong_detail", "title": "Gravity", "rank": 10, "info": ""}
+{"q": 102, "method": "bm25_stem", "type": "wrong_detail", "title": "Gravity", "rank": 5, "info": ""}
+{"q": 103, "method": "bm25", "type": "vibe", "title": "Gravity", "rank": 17, "info": ""}
+{"q": 103, "method": "bm25_stem", "type": "vibe", "title": "Gravity", "rank": 19, "info": ""}
+{"q": 104, "method": "bm25", "type": "precise", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 104, "method": "bm25_stem", "type": "precise", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 105, "method": "bm25", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 105, "method": "bm25_stem", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 106, "method": "bm25", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 106, "method": "bm25_stem", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": ""}
+{"q": 107, "method": "bm25", "type": "vibe", "title": "The Truman Show", "rank": null, "info": ""}
+{"q": 107, "method": "bm25_stem", "type": "vibe", "title": "The Truman Show", "rank": null, "info": ""}
+{"q": 108, "method": "bm25", "type": "precise", "title": "Cast Away", "rank": 1, "info": ""}
+{"q": 108, "method": "bm25_stem", "type": "precise", "title": "Cast Away", "rank": 1, "info": ""}
+{"q": 109, "method": "bm25", "type": "no_names", "title": "Cast Away", "rank": 1, "info": ""}
+{"q": 109, "method": "bm25_stem", "type": "no_names", "title": "Cast Away", "rank": 1, "info": ""}
+{"q": 110, "method": "bm25", "type": "wrong_detail", "title": "Cast Away", "rank": 3, "info": ""}
+{"q": 110, "method": "bm25_stem", "type": "wrong_detail", "title": "Cast Away", "rank": 8, "info": ""}
+{"q": 111, "method": "bm25", "type": "vibe", "title": "Cast Away", "rank": 3, "info": ""}
+{"q": 111, "method": "bm25_stem", "type": "vibe", "title": "Cast Away", "rank": 1, "info": ""}
+{"q": 112, "method": "bm25", "type": "precise", "title": "Interstellar", "rank": 2, "info": ""}
+{"q": 112, "method": "bm25_stem", "type": "precise", "title": "Interstellar", "rank": 2, "info": ""}
+{"q": 113, "method": "bm25", "type": "no_names", "title": "Interstellar", "rank": 1, "info": ""}
+{"q": 113, "method": "bm25_stem", "type": "no_names", "title": "Interstellar", "rank": 1, "info": ""}
+{"q": 114, "method": "bm25", "type": "wrong_detail", "title": "Interstellar", "rank": 17, "info": ""}
+{"q": 114, "method": "bm25_stem", "type": "wrong_detail", "title": "Interstellar", "rank": 2, "info": ""}
+{"q": 115, "method": "bm25", "type": "vibe", "title": "Interstellar", "rank": null, "info": ""}
+{"q": 115, "method": "bm25_stem", "type": "vibe", "title": "Interstellar", "rank": null, "info": ""}
+{"q": 116, "method": "bm25", "type": "precise", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 116, "method": "bm25_stem", "type": "precise", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 117, "method": "bm25", "type": "no_names", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 117, "method": "bm25_stem", "type": "no_names", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 118, "method": "bm25", "type": "wrong_detail", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 118, "method": "bm25_stem", "type": "wrong_detail", "title": "Shrek", "rank": 1, "info": ""}
+{"q": 119, "method": "bm25", "type": "vibe", "title": "Shrek", "rank": 4, "info": ""}
+{"q": 119, "method": "bm25_stem", "type": "vibe", "title": "Shrek", "rank": 8, "info": ""}
+{"q": 120, "method": "bm25", "type": "precise", "title": "The Dark Knight", "rank": 2, "info": ""}
+{"q": 120, "method": "bm25_stem", "type": "precise", "title": "The Dark Knight", "rank": 1, "info": ""}
+{"q": 121, "method": "bm25", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 121, "method": "bm25_stem", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 122, "method": "bm25", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 122, "method": "bm25_stem", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 123, "method": "bm25", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 123, "method": "bm25_stem", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": ""}
+{"q": 124, "method": "bm25", "type": "precise", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 124, "method": "bm25_stem", "type": "precise", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 125, "method": "bm25", "type": "no_names", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 125, "method": "bm25_stem", "type": "no_names", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 126, "method": "bm25", "type": "wrong_detail", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 126, "method": "bm25_stem", "type": "wrong_detail", "title": "Mean Girls", "rank": 2, "info": ""}
+{"q": 127, "method": "bm25", "type": "vibe", "title": "Mean Girls", "rank": 1, "info": ""}
+{"q": 127, "method": "bm25_stem", "type": "vibe", "title": "Mean Girls", "rank": 5, "info": ""}
+{"q": 128, "method": "bm25", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": ""}
+{"q": 128, "method": "bm25_stem", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": ""}
+{"q": 129, "method": "bm25", "type": "no_names", "title": "The Hunger Games", "rank": 1, "info": ""}
+{"q": 129, "method": "bm25_stem", "type": "no_names", "title": "The Hunger Games", "rank": 1, "info": ""}
+{"q": 130, "method": "bm25", "type": "wrong_detail", "title": "The Hunger Games", "rank": 1, "info": ""}
+{"q": 130, "method": "bm25_stem", "type": "wrong_detail", "title": "The Hunger Games", "rank": 2, "info": ""}
+{"q": 131, "method": "bm25", "type": "vibe", "title": "The Hunger Games", "rank": 5, "info": ""}
+{"q": 131, "method": "bm25_stem", "type": "vibe", "title": "The Hunger Games", "rank": 7, "info": ""}
+{"q": 132, "method": "bm25", "type": "precise", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 132, "method": "bm25_stem", "type": "precise", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 133, "method": "bm25", "type": "no_names", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 133, "method": "bm25_stem", "type": "no_names", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 134, "method": "bm25", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 134, "method": "bm25_stem", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 135, "method": "bm25", "type": "vibe", "title": "Gladiator", "rank": 3, "info": ""}
+{"q": 135, "method": "bm25_stem", "type": "vibe", "title": "Gladiator", "rank": 1, "info": ""}
+{"q": 136, "method": "bm25", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": ""}
+{"q": 136, "method": "bm25_stem", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": ""}
+{"q": 137, "method": "bm25", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": ""}
+{"q": 137, "method": "bm25_stem", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": ""}
+{"q": 138, "method": "bm25", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 3, "info": ""}
+{"q": 138, "method": "bm25_stem", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 3, "info": ""}
+{"q": 139, "method": "bm25", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 3, "info": ""}
+{"q": 139, "method": "bm25_stem", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 2, "info": ""}
+{"q": 140, "method": "bm25", "type": "precise", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 140, "method": "bm25_stem", "type": "precise", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 141, "method": "bm25", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 141, "method": "bm25_stem", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 142, "method": "bm25", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 142, "method": "bm25_stem", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": 1, "info": ""}
+{"q": 143, "method": "bm25", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": ""}
+{"q": 143, "method": "bm25_stem", "type": "vibe", "title": "Monsters, Inc.", "rank": 12, "info": ""}
+{"q": 144, "method": "bm25", "type": "precise", "title": "Inside Out", "rank": 1, "info": ""}
+{"q": 144, "method": "bm25_stem", "type": "precise", "title": "Inside Out", "rank": 1, "info": ""}
+{"q": 145, "method": "bm25", "type": "no_names", "title": "Inside Out", "rank": null, "info": ""}
+{"q": 145, "method": "bm25_stem", "type": "no_names", "title": "Inside Out", "rank": 20, "info": ""}
+{"q": 146, "method": "bm25", "type": "wrong_detail", "title": "Inside Out", "rank": 10, "info": ""}
+{"q": 146, "method": "bm25_stem", "type": "wrong_detail", "title": "Inside Out", "rank": 16, "info": ""}
+{"q": 147, "method": "bm25", "type": "vibe", "title": "Inside Out", "rank": null, "info": ""}
+{"q": 147, "method": "bm25_stem", "type": "vibe", "title": "Inside Out", "rank": null, "info": ""}
+{"q": 148, "method": "bm25", "type": "precise", "title": "Mad Max: Fury Road", "rank": 1, "info": ""}
+{"q": 148, "method": "bm25_stem", "type": "precise", "title": "Mad Max: Fury Road", "rank": 2, "info": ""}
+{"q": 149, "method": "bm25", "type": "no_names", "title": "Mad Max: Fury Road", "rank": 19, "info": ""}
+{"q": 149, "method": "bm25_stem", "type": "no_names", "title": "Mad Max: Fury Road", "rank": null, "info": ""}
+{"q": 150, "method": "bm25", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": null, "info": ""}
+{"q": 150, "method": "bm25_stem", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": null, "info": ""}
+{"q": 151, "method": "bm25", "type": "vibe", "title": "Mad Max: Fury Road", "rank": null, "info": ""}
+{"q": 151, "method": "bm25_stem", "type": "vibe", "title": "Mad Max: Fury Road", "rank": null, "info": ""}
+{"q": 152, "method": "bm25", "type": "precise", "title": "The Martian", "rank": 2, "info": ""}
+{"q": 152, "method": "bm25_stem", "type": "precise", "title": "The Martian", "rank": 2, "info": ""}
+{"q": 153, "method": "bm25", "type": "no_names", "title": "The Martian", "rank": 3, "info": ""}
+{"q": 153, "method": "bm25_stem", "type": "no_names", "title": "The Martian", "rank": 6, "info": ""}
+{"q": 154, "method": "bm25", "type": "wrong_detail", "title": "The Martian", "rank": 12, "info": ""}
+{"q": 154, "method": "bm25_stem", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": ""}
+{"q": 155, "method": "bm25", "type": "vibe", "title": "The Martian", "rank": null, "info": ""}
+{"q": 155, "method": "bm25_stem", "type": "vibe", "title": "The Martian", "rank": null, "info": ""}
+{"q": 156, "method": "bm25", "type": "precise", "title": "Zootopia", "rank": 1, "info": ""}
+{"q": 156, "method": "bm25_stem", "type": "precise", "title": "Zootopia", "rank": 1, "info": ""}
+{"q": 157, "method": "bm25", "type": "no_names", "title": "Zootopia", "rank": 1, "info": ""}
+{"q": 157, "method": "bm25_stem", "type": "no_names", "title": "Zootopia", "rank": 2, "info": ""}
+{"q": 158, "method": "bm25", "type": "wrong_detail", "title": "Zootopia", "rank": 1, "info": ""}
+{"q": 158, "method": "bm25_stem", "type": "wrong_detail", "title": "Zootopia", "rank": 2, "info": ""}
+{"q": 159, "method": "bm25", "type": "vibe", "title": "Zootopia", "rank": null, "info": ""}
+{"q": 159, "method": "bm25_stem", "type": "vibe", "title": "Zootopia", "rank": null, "info": ""}
+{"q": 160, "method": "bm25", "type": "precise", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 160, "method": "bm25_stem", "type": "precise", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 161, "method": "bm25", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 161, "method": "bm25_stem", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 162, "method": "bm25", "type": "wrong_detail", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 162, "method": "bm25_stem", "type": "wrong_detail", "title": "Spirited Away", "rank": 1, "info": ""}
+{"q": 163, "method": "bm25", "type": "vibe", "title": "Spirited Away", "rank": null, "info": ""}
+{"q": 163, "method": "bm25_stem", "type": "vibe", "title": "Spirited Away", "rank": null, "info": ""}
+{"q": 164, "method": "bm25", "type": "precise", "title": "3 Idiots", "rank": 1, "info": ""}
+{"q": 164, "method": "bm25_stem", "type": "precise", "title": "3 Idiots", "rank": 1, "info": ""}
+{"q": 165, "method": "bm25", "type": "no_names", "title": "3 Idiots", "rank": 4, "info": ""}
+{"q": 165, "method": "bm25_stem", "type": "no_names", "title": "3 Idiots", "rank": 2, "info": ""}
+{"q": 166, "method": "bm25", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": ""}
+{"q": 166, "method": "bm25_stem", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": ""}
+{"q": 167, "method": "bm25", "type": "vibe", "title": "3 Idiots", "rank": null, "info": ""}
+{"q": 167, "method": "bm25_stem", "type": "vibe", "title": "3 Idiots", "rank": null, "info": ""}
+{"q": 168, "method": "bm25", "type": "precise", "title": "Train to Busan", "rank": 1, "info": ""}
+{"q": 168, "method": "bm25_stem", "type": "precise", "title": "Train to Busan", "rank": 1, "info": ""}
+{"q": 169, "method": "bm25", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": ""}
+{"q": 169, "method": "bm25_stem", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": ""}
+{"q": 170, "method": "bm25", "type": "wrong_detail", "title": "Train to Busan", "rank": 4, "info": ""}
+{"q": 170, "method": "bm25_stem", "type": "wrong_detail", "title": "Train to Busan", "rank": 2, "info": ""}
+{"q": 171, "method": "bm25", "type": "vibe", "title": "Train to Busan", "rank": 5, "info": ""}
+{"q": 171, "method": "bm25_stem", "type": "vibe", "title": "Train to Busan", "rank": 9, "info": ""}
+{"q": 172, "method": "bm25", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 172, "method": "bm25_stem", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 173, "method": "bm25", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 173, "method": "bm25_stem", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 174, "method": "bm25", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 174, "method": "bm25_stem", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 175, "method": "bm25", "type": "vibe", "title": "Kung Fu Panda", "rank": 1, "info": ""}
+{"q": 175, "method": "bm25_stem", "type": "vibe", "title": "Kung Fu Panda", "rank": 2, "info": ""}
+{"q": 176, "method": "bm25", "type": "precise", "title": "Die Hard", "rank": 1, "info": ""}
+{"q": 176, "method": "bm25_stem", "type": "precise", "title": "Die Hard", "rank": 1, "info": ""}
+{"q": 177, "method": "bm25", "type": "no_names", "title": "Die Hard", "rank": null, "info": ""}
+{"q": 177, "method": "bm25_stem", "type": "no_names", "title": "Die Hard", "rank": 9, "info": ""}
+{"q": 178, "method": "bm25", "type": "wrong_detail", "title": "Die Hard", "rank": null, "info": ""}
+{"q": 178, "method": "bm25_stem", "type": "wrong_detail", "title": "Die Hard", "rank": 5, "info": ""}
+{"q": 179, "method": "bm25", "type": "vibe", "title": "Die Hard", "rank": null, "info": ""}
+{"q": 179, "method": "bm25_stem", "type": "vibe", "title": "Die Hard", "rank": null, "info": ""}
+{"q": 180, "method": "bm25", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": ""}
+{"q": 180, "method": "bm25_stem", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": ""}
+{"q": 181, "method": "bm25", "type": "no_names", "title": "Ghostbusters", "rank": 13, "info": ""}
+{"q": 181, "method": "bm25_stem", "type": "no_names", "title": "Ghostbusters", "rank": 14, "info": ""}
+{"q": 182, "method": "bm25", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": ""}
+{"q": 182, "method": "bm25_stem", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": ""}
+{"q": 183, "method": "bm25", "type": "vibe", "title": "Ghostbusters", "rank": 1, "info": ""}
+{"q": 183, "method": "bm25_stem", "type": "vibe", "title": "Ghostbusters", "rank": 1, "info": ""}
+{"q": 184, "method": "bm25", "type": "precise", "title": "The Terminator", "rank": 1, "info": ""}
+{"q": 184, "method": "bm25_stem", "type": "precise", "title": "The Terminator", "rank": 1, "info": ""}
+{"q": 185, "method": "bm25", "type": "no_names", "title": "The Terminator", "rank": 1, "info": ""}
+{"q": 185, "method": "bm25_stem", "type": "no_names", "title": "The Terminator", "rank": 2, "info": ""}
+{"q": 186, "method": "bm25", "type": "wrong_detail", "title": "The Terminator", "rank": 6, "info": ""}
+{"q": 186, "method": "bm25_stem", "type": "wrong_detail", "title": "The Terminator", "rank": 10, "info": ""}
+{"q": 187, "method": "bm25", "type": "vibe", "title": "The Terminator", "rank": null, "info": ""}
+{"q": 187, "method": "bm25_stem", "type": "vibe", "title": "The Terminator", "rank": null, "info": ""}
+{"q": 188, "method": "bm25", "type": "precise", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 188, "method": "bm25_stem", "type": "precise", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 189, "method": "bm25", "type": "no_names", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 189, "method": "bm25_stem", "type": "no_names", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 190, "method": "bm25", "type": "wrong_detail", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 190, "method": "bm25_stem", "type": "wrong_detail", "title": "Big Hero 6", "rank": 1, "info": ""}
+{"q": 191, "method": "bm25", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": ""}
+{"q": 191, "method": "bm25_stem", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": ""}
+{"q": 192, "method": "bm25", "type": "precise", "title": "Taken", "rank": 1, "info": ""}
+{"q": 192, "method": "bm25_stem", "type": "precise", "title": "Taken", "rank": 1, "info": ""}
+{"q": 193, "method": "bm25", "type": "no_names", "title": "Taken", "rank": null, "info": ""}
+{"q": 193, "method": "bm25_stem", "type": "no_names", "title": "Taken", "rank": 9, "info": ""}
+{"q": 194, "method": "bm25", "type": "wrong_detail", "title": "Taken", "rank": null, "info": ""}
+{"q": 194, "method": "bm25_stem", "type": "wrong_detail", "title": "Taken", "rank": null, "info": ""}
+{"q": 195, "method": "bm25", "type": "vibe", "title": "Taken", "rank": null, "info": ""}
+{"q": 195, "method": "bm25_stem", "type": "vibe", "title": "Taken", "rank": null, "info": ""}
+{"q": 196, "method": "bm25", "type": "precise", "title": "Edward Scissorhands", "rank": 1, "info": ""}
+{"q": 196, "method": "bm25_stem", "type": "precise", "title": "Edward Scissorhands", "rank": 1, "info": ""}
+{"q": 197, "method": "bm25", "type": "no_names", "title": "Edward Scissorhands", "rank": null, "info": ""}
+{"q": 197, "method": "bm25_stem", "type": "no_names", "title": "Edward Scissorhands", "rank": 1, "info": ""}
+{"q": 198, "method": "bm25", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": null, "info": ""}
+{"q": 198, "method": "bm25_stem", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": 10, "info": ""}
+{"q": 199, "method": "bm25", "type": "vibe", "title": "Edward Scissorhands", "rank": 1, "info": ""}
+{"q": 199, "method": "bm25_stem", "type": "vibe", "title": "Edward Scissorhands", "rank": 1, "info": ""}
+{"q": 0, "method": "qwen_rewrite", "type": "precise", "title": "Titanic", "rank": 1, "info": "Jack and Rose, a young couple, fall in love aboard the Titanic before the ship hits an iceberg, leading to one of the most famous maritime disasters in history."}
+{"q": 0, "method": "qwen_guess", "type": "precise", "title": "Titanic", "rank": 1, "info": "Titanic"}
+{"q": 1, "method": "qwen_rewrite", "type": "no_names", "title": "Titanic", "rank": null, "info": "A struggling artist and a wealthy engaged woman fall in love on a large ship that sinks during a storm."}
+{"q": 1, "method": "qwen_guess", "type": "no_names", "title": "Titanic", "rank": 1, "info": "Titanic"}
+{"q": 2, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Titanic", "rank": null, "info": "A struggling artist and a wealthy engaged woman fall in love on a massive ship that catches fire and sinks."}
+{"q": 2, "method": "qwen_guess", "type": "wrong_detail", "title": "Titanic", "rank": 1, "info": "Titanic"}
+{"q": 3, "method": "qwen_rewrite", "type": "vibe", "title": "Titanic", "rank": null, "info": "In this old sad romance, an elderly woman narrates a tale from her past on a small, dilapidated boat. The protagonist, an older woman, stands with her arms outstretched, seemingly embodying a moment of vulnerability and connection in the midst of the story's melancholic backdrop."}
+{"q": 3, "method": "qwen_guess", "type": "vibe", "title": "Titanic", "rank": null, "info": "A Walk in the Clouds"}
+{"q": 4, "method": "qwen_rewrite", "type": "precise", "title": "Jurassic Park", "rank": 2, "info": "John Hammond initiates a park on Isla Nublar featuring cloned dinosaurs, including a T. rex, which subsequently escapes."}
+{"q": 4, "method": "qwen_guess", "type": "precise", "title": "Jurassic Park", "rank": 1, "info": "Jurassic Park"}
+{"q": 5, "method": "qwen_rewrite", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": "Scientists visit a theme park with cloned dinosaurs, only to find themselves trapped when a power outage causes the containment systems to fail, allowing the dinosaurs to escape into the park's environment."}
+{"q": 5, "method": "qwen_guess", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": "Jurassic Park"}
+{"q": 6, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Jurassic Park", "rank": 1, "info": "Scientists visit a theme park with cloned dinosaurs in a desert setting. When the power goes out, the cloned dinosaurs escape into the wild, leading to a chaotic and dangerous situation."}
+{"q": 6, "method": "qwen_guess", "type": "wrong_detail", "title": "Jurassic Park", "rank": 1, "info": "Jurassic Park"}
+{"q": 7, "method": "qwen_rewrite", "type": "vibe", "title": "Jurassic Park", "rank": 5, "info": "In a kitchen setting, a group of children hides from approaching raptors while observing a strange ripple effect in a glass of water, hinting at the presence of a larger threat lurking nearby."}
+{"q": 7, "method": "qwen_guess", "type": "vibe", "title": "Jurassic Park", "rank": 1, "info": "Jurassic Park"}
+{"q": 8, "method": "qwen_rewrite", "type": "precise", "title": "The Matrix", "rank": 1, "info": "Neo is freed from the Matrix by Morpheus and Trinity, learning that the simulated reality they inhabit is actually a complex computer program created and controlled by machines."}
+{"q": 8, "method": "qwen_guess", "type": "precise", "title": "The Matrix", "rank": 1, "info": "The Matrix"}
+{"q": 9, "method": "qwen_rewrite", "type": "no_names", "title": "The Matrix", "rank": 1, "info": "In this story, a hacker uncovers evidence suggesting the world they live in is an elaborate computer simulation, and that humans are unwittingly used as power sources by unseen machines."}
+{"q": 9, "method": "qwen_guess", "type": "no_names", "title": "The Matrix", "rank": null, "info": "Tron: Legacy"}
+{"q": 0, "method": "qwen_rag_anchored", "type": "precise", "title": "Titanic", "rank": 1, "info": "1, 2, 12, 11, 10"}
+{"q": 1, "method": "qwen_rag_anchored", "type": "no_names", "title": "Titanic", "rank": null, "info": "2, 4, 5, 1, 9"}
+{"q": 2, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Titanic", "rank": null, "info": "4, 1, 3, 7, 2"}
+{"q": 3, "method": "qwen_rag_anchored", "type": "vibe", "title": "Titanic", "rank": null, "info": "2, 1, 6, 12, 3"}
+{"q": 4, "method": "qwen_rag_anchored", "type": "precise", "title": "Jurassic Park", "rank": 2, "info": "1, 2, 3, 4, 10"}
+{"q": 5, "method": "qwen_rag_anchored", "type": "no_names", "title": "Jurassic Park", "rank": 3, "info": "4, 3, 1, 1, 5"}
+{"q": 6, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Jurassic Park", "rank": 2, "info": "4, 1, 3, 7, 2"}
+{"q": 7, "method": "qwen_rag_anchored", "type": "vibe", "title": "Jurassic Park", "rank": 3, "info": "4, 1, 3, 2, 6"}
+{"q": 8, "method": "qwen_rag_anchored", "type": "precise", "title": "The Matrix", "rank": 1, "info": "1, 2, 12, 3, 11"}
+{"q": 9, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Matrix", "rank": 3, "info": "4, 2, 1, 12, 3"}
+{"q": 10, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Matrix", "rank": 2, "info": "A hacker uncovers that the world they live in is an advanced computer simulation, and that humans are unknowingly used as power sources by an alien race."}
+{"q": 10, "method": "qwen_guess", "type": "wrong_detail", "title": "The Matrix", "rank": null, "info": "Tron: Legacy"}
+{"q": 10, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Matrix", "rank": 3, "info": "1, 2, 3, 12, 7"}
+{"q": 11, "method": "qwen_rewrite", "type": "vibe", "title": "The Matrix", "rank": null, "info": "In a futuristic, high-tech setting, a man in a long black coat dodges rapid gunfire in slow motion. He must choose between taking the red or the blue pill, each leading to a different path in a complex and mysterious narrative."}
+{"q": 11, "method": "qwen_guess", "type": "vibe", "title": "The Matrix", "rank": 1, "info": "The Matrix"}
+{"q": 11, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Matrix", "rank": null, "info": "4, 1, 3, 5, 2"}
+{"q": 12, "method": "qwen_rewrite", "type": "precise", "title": "Toy Story", "rank": 1, "info": "Woody, a cowboy-themed toy, becomes jealous of Buzz Lightyear, the space explorer toy that Andy, his owner, has recently acquired."}
+{"q": 12, "method": "qwen_guess", "type": "precise", "title": "Toy Story", "rank": null, "info": "A Bug's Life"}
+{"q": 12, "method": "qwen_rag_anchored", "type": "precise", "title": "Toy Story", "rank": 1, "info": "1, 2, 3, 12, 15"}
+{"q": 13, "method": "qwen_rewrite", "type": "no_names", "title": "Toy Story", "rank": 1, "info": "In a dimly lit, forgotten attic, an old cowboy action figure becomes animated when no one is around. Jealous of a shiny new space ranger toy that has recently arrived, the cowboy figure plots to outshine its rival and regain the attention of the room's inhabitants."}
+{"q": 13, "method": "qwen_guess", "type": "no_names", "title": "Toy Story", "rank": 1, "info": "Toy Story"}
+{"q": 13, "method": "qwen_rag_anchored", "type": "no_names", "title": "Toy Story", "rank": 1, "info": "1, 4, 2, 3, 7"}
+{"q": 14, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": "In this story, toys come to life when no one is around, and an old pirate toy becomes jealous of a new space ranger toy, leading to a series of adventures and conflicts within the toy world."}
+{"q": 14, "method": "qwen_guess", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": "Toy Story"}
+{"q": 14, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Toy Story", "rank": 3, "info": "4, 5, 1, 7, 2"}
+{"q": 15, "method": "qwen_rewrite", "type": "vibe", "title": "Toy Story", "rank": null, "info": "In this cartoon, toys come to life and freeze when the child returns home, experiencing various adventures and challenges that take place in a colorful, imaginative setting."}
+{"q": 15, "method": "qwen_guess", "type": "vibe", "title": "Toy Story", "rank": 1, "info": "Toy Story"}
+{"q": 15, "method": "qwen_rag_anchored", "type": "vibe", "title": "Toy Story", "rank": null, "info": "1, 9, 10, 2, 3"}
+{"q": 16, "method": "qwen_rewrite", "type": "precise", "title": "The Lion King", "rank": 1, "info": "Simba, the rightful heir to the Pride Lands, flees after his father Mufasa is killed by his uncle Scar. Years later, Simba returns to Pride Rock, facing challenges and confronting his past to reclaim his throne."}
+{"q": 16, "method": "qwen_guess", "type": "precise", "title": "The Lion King", "rank": 1, "info": "The Lion King"}
+{"q": 16, "method": "qwen_rag_anchored", "type": "precise", "title": "The Lion King", "rank": 2, "info": "4, 1, 12, 10, 2"}
+{"q": 17, "method": "qwen_rewrite", "type": "no_names", "title": "The Lion King", "rank": 6, "info": "A young lion prince, the rightful heir to the throne, flees after his evil uncle murders their father, the king. Years later, the prince returns with a loyal group of animals to reclaim what is rightfully his, facing numerous challenges and battles with the uncle and his supporters."}
+{"q": 17, "method": "qwen_guess", "type": "no_names", "title": "The Lion King", "rank": 1, "info": "The Lion King"}
+{"q": 17, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Lion King", "rank": null, "info": "1, 2, 6, 4, 5"}
+{"q": 18, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": "A young prince, presumed dead after his evil uncle murdered their father, the king, runs away from his uncle's clutches. Years later, he returns to reclaim his rightful throne from the usurper."}
+{"q": 18, "method": "qwen_guess", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": "Prince of Thieves"}
+{"q": 18, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": "3, 1, 8, 9, 10"}
+{"q": 19, "method": "qwen_rewrite", "type": "vibe", "title": "The Lion King", "rank": 1, "info": "In this cartoon, a baby animal is held up on a cliff at sunrise, and all the animals present bow in respect. The serene scene sets the stage for a celebration, with the animals gathered to pay homage to the newborn, who is believed to bring good fortune."}
+{"q": 19, "method": "qwen_guess", "type": "vibe", "title": "The Lion King", "rank": 1, "info": "The Lion King"}
+{"q": 19, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Lion King", "rank": 1, "info": "1, 3, 7, 4, 5"}
+{"q": 20, "method": "qwen_rewrite", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": "Marlin, a lovable clownfish, sets out on a journey with his forgetful friend Dory to find his lost son Nemo in a dentist's aquarium in the vibrant city of Sydney, overcoming numerous challenges along the way."}
+{"q": 20, "method": "qwen_guess", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": "Finding Nemo"}
+{"q": 20, "method": "qwen_rag_anchored", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": "1, 2, 3, 4, 6"}
+{"q": 21, "method": "qwen_rewrite", "type": "no_names", "title": "Finding Nemo", "rank": 2, "info": "A father fish, feeling anxious, travels across the ocean with a forgetful fish to rescue their son who has been taken by a diver."}
+{"q": 21, "method": "qwen_guess", "type": "no_names", "title": "Finding Nemo", "rank": null, "info": "Moana"}
+{"q": 21, "method": "qwen_rag_anchored", "type": "no_names", "title": "Finding Nemo", "rank": 1, "info": "3, 4, 1, 9, 10"}
+{"q": 22, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Finding Nemo", "rank": 1, "info": "A father, portrayed as a nervous fish, and a forgetful turtle embark on a journey across the ocean to rescue their son, who has been taken by a diver."}
+{"q": 22, "method": "qwen_guess", "type": "wrong_detail", "title": "Finding Nemo", "rank": null, "info": "The Big Swim"}
+{"q": 22, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Finding Nemo", "rank": 2, "info": "1, 2, 7, 3, 5"}
+{"q": 23, "method": "qwen_rewrite", "type": "vibe", "title": "Finding Nemo", "rank": null, "info": "In an animated ocean setting, a forgetful blue fish character keeps repeating the phrase \"just keep swimming\" despite facing various challenges and obstacles, reflecting the theme of perseverance and resilience in the face of forgetfulness."}
+{"q": 23, "method": "qwen_guess", "type": "vibe", "title": "Finding Nemo", "rank": 1, "info": "Finding Nemo"}
+{"q": 23, "method": "qwen_rag_anchored", "type": "vibe", "title": "Finding Nemo", "rank": 2, "info": "2, 4, 1, 7, 3"}
+{"q": 24, "method": "qwen_rewrite", "type": "precise", "title": "Jaws", "rank": 1, "info": "The police chief, Brody, along with his colleagues Hooper and Quint, embark on a mission to hunt a great white shark terrorizing the coastal town of Amity Island."}
+{"q": 24, "method": "qwen_guess", "type": "precise", "title": "Jaws", "rank": 1, "info": "Jaws"}
+{"q": 24, "method": "qwen_rag_anchored", "type": "precise", "title": "Jaws", "rank": 1, "info": "1, 2, 4, 6, 7"}
+{"q": 25, "method": "qwen_rewrite", "type": "no_names", "title": "Jaws", "rank": 1, "info": "In a beach town, a giant shark begins attacking swimmers. A police chief, a scientist, and a local fisherman team up to hunt and destroy the threatening predator."}
+{"q": 25, "method": "qwen_guess", "type": "no_names", "title": "Jaws", "rank": 1, "info": "Jaws"}
+{"q": 25, "method": "qwen_rag_anchored", "type": "no_names", "title": "Jaws", "rank": 1, "info": "1, 10, 2, 9, 5"}
+{"q": 26, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Jaws", "rank": 3, "info": "In a beach town, a giant shark begins attacking swimmers. A police chief, a scientist, and a fisherman team up to hunt the shark using a submarine."}
+{"q": 26, "method": "qwen_guess", "type": "wrong_detail", "title": "Jaws", "rank": 1, "info": "Jaws"}
+{"q": 26, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Jaws", "rank": 1, "info": "2, 1, 3, 5, 7"}
+{"q": 27, "method": "qwen_rewrite", "type": "vibe", "title": "Jaws", "rank": null, "info": "In this old movie, a group of swimmers encounters a terrifying creature under the ominous backdrop of a repetitive musical score. As night falls and the creature begins to attack, the characters realize they need to find a larger boat to escape the impending doom."}
+{"q": 27, "method": "qwen_guess", "type": "vibe", "title": "Jaws", "rank": null, "info": "Jumanji"}
+{"q": 27, "method": "qwen_rag_anchored", "type": "vibe", "title": "Jaws", "rank": null, "info": "5, 9, 1, 4, 3"}
+{"q": 28, "method": "qwen_rewrite", "type": "precise", "title": "Back to the Future", "rank": 1, "info": "In the plain words suitable for a Wikipedia plot summary, Marty McFly travels back in time to 1955 using Doc Brown's modified DeLorean, with the goal of ensuring his parents, who are not yet married, fall in love."}
+{"q": 28, "method": "qwen_guess", "type": "precise", "title": "Back to the Future", "rank": 1, "info": "Back to the Future"}
+{"q": 28, "method": "qwen_rag_anchored", "type": "precise", "title": "Back to the Future", "rank": 2, "info": "1, 3, 12, 7, 2"}
+{"q": 29, "method": "qwen_rewrite", "type": "no_names", "title": "Back to the Future", "rank": null, "info": "A teenager accidentally travels back in time using a car belonging to a scientist, which forces him to ensure his parents meet, altering the course of his family's history."}
+{"q": 29, "method": "qwen_guess", "type": "no_names", "title": "Back to the Future", "rank": 1, "info": "Back to the Future"}
+{"q": 29, "method": "qwen_rag_anchored", "type": "no_names", "title": "Back to the Future", "rank": 2, "info": "4, 5, 1, 3, 2"}
+{"q": 30, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Back to the Future", "rank": null, "info": "A teenager accidentally travels back in time using a scientist's phone booth, which leads to him having to ensure his parents meet, altering the course of his own birth and potentially the course of history."}
+{"q": 30, "method": "qwen_guess", "type": "wrong_detail", "title": "Back to the Future", "rank": 1, "info": "Back to the Future"}
+{"q": 30, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Back to the Future", "rank": null, "info": "3, 1, 2, 7, 4"}
+{"q": 31, "method": "qwen_rewrite", "type": "vibe", "title": "Back to the Future", "rank": null, "info": "In the 1980s, a young boy rides a skateboard through a futuristic cityscape, pursued by a deranged scientist with white hair who believes the boy possesses a special power that can break the laws of physics. The car chase scenes depict the protagonist attempting to outrun the scientist's vehicle, which must reach a speed of 88 miles per hour to defeat the scientist's theories."}
+{"q": 31, "method": "qwen_guess", "type": "vibe", "title": "Back to the Future", "rank": 1, "info": "Back to the Future"}
+{"q": 31, "method": "qwen_rag_anchored", "type": "vibe", "title": "Back to the Future", "rank": null, "info": "4, 8, 1, 2, 5"}
+{"q": 32, "method": "qwen_rewrite", "type": "precise", "title": "Groundhog Day", "rank": 1, "info": "Phil Connors, a weatherman, discovers he is repeatedly born on February 2 in the same small town of Punxsutawney. Realizing he is trapped in a time loop, he attempts to change events to prevent his demise, altering the town's events each time February 2 arrives."}
+{"q": 32, "method": "qwen_guess", "type": "precise", "title": "Groundhog Day", "rank": null, "info": "Serendipity"}
+{"q": 32, "method": "qwen_rag_anchored", "type": "precise", "title": "Groundhog Day", "rank": 1, "info": "1, 1, 3, 4, 7"}
+{"q": 33, "method": "qwen_rewrite", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": "A grumpy TV weatherman finds himself stuck reliving the same day over and over again in a small, seemingly mundane town, leading to a series of increasingly absurd and humorous situations."}
+{"q": 33, "method": "qwen_guess", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": "Groundhog Day"}
+{"q": 33, "method": "qwen_rag_anchored", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": "1, 4, 2, 7, 10"}
+{"q": 34, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Groundhog Day", "rank": 1, "info": "A grumpy TV weatherman finds himself stuck reliving the same day repeatedly on a cruise ship, leading to increasingly chaotic and humorous situations as he tries to navigate his mundane routine."}
+{"q": 34, "method": "qwen_guess", "type": "wrong_detail", "title": "Groundhog Day", "rank": 1, "info": "Groundhog Day"}
+{"q": 34, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Groundhog Day", "rank": null, "info": "4, 8, 1, 7, 3"}
+{"q": 35, "method": "qwen_rewrite", "type": "vibe", "title": "Groundhog Day", "rank": 9, "info": "In this comedy, a man consistently wakes up to the same song playing on his alarm clock every morning, leading to a series of humorous and absurd situations as he tries to uncover the reason behind this peculiar phenomenon."}
+{"q": 35, "method": "qwen_guess", "type": "vibe", "title": "Groundhog Day", "rank": null, "info": "Sleepless in Seattle"}
+{"q": 35, "method": "qwen_rag_anchored", "type": "vibe", "title": "Groundhog Day", "rank": null, "info": "3, 1, 2, 9, 10"}
+{"q": 36, "method": "qwen_rewrite", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": "Andy Dufresne is sentenced to Shawshank prison for murder charges and befriends Red, an elderly inmate, during his time there."}
+{"q": 36, "method": "qwen_guess", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": "The Shawshank Redemption"}
+{"q": 36, "method": "qwen_rag_anchored", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": "1, 1"}
+{"q": 37, "method": "qwen_rewrite", "type": "no_names", "title": "The Shawshank Redemption", "rank": 2, "info": "A banker, wrongly convicted of killing his wife, spends decades in prison while secretly escaping through a tunnel beneath his cell."}
+{"q": 37, "method": "qwen_guess", "type": "no_names", "title": "The Shawshank Redemption", "rank": 1, "info": "The Shawshank Redemption"}
+{"q": 37, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Shawshank Redemption", "rank": null, "info": "2, 3, 1, 10, 4"}
+{"q": 38, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": null, "info": "A physician who was unjustly imprisoned for his wife's murder spends decades in prison, secretly planning and executing an escape through a tunnel."}
+{"q": 38, "method": "qwen_guess", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": 1, "info": "The Shawshank Redemption"}
+{"q": 38, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": null, "info": "10, 8, 1, 5, 7"}
+{"q": 39, "method": "qwen_rewrite", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": "In this prison movie, a prisoner crawls through a sewer pipe to escape and stands in the rain with his arms raised, symbolizing his freedom and defiance against the oppressive system."}
+{"q": 39, "method": "qwen_guess", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": "Creedence"}
+{"q": 39, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": "3, 8, 1, 9, 10"}
+{"q": 40, "method": "qwen_rewrite", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": "Forrest Gump narrates his life story on a bench, spanning from his time in Vietnam to his relationship with Jenny and his journey running across America."}
+{"q": 40, "method": "qwen_guess", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": "Forrest Gump"}
+{"q": 40, "method": "qwen_rag_anchored", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": "1, 4, 3, 10, 2"}
+{"q": 41, "method": "qwen_rewrite", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": "A man with a below-average intelligence accidentally becomes involved in significant historical events while deeply loving his childhood friend."}
+{"q": 41, "method": "qwen_guess", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": "Midnight Cowboy"}
+{"q": 41, "method": "qwen_rag_anchored", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": "1, 3, 4, 2, 5"}
+{"q": 42, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": "A man with a below-average intelligence accidentally becomes involved in World War II while still cherishing his childhood friendship."}
+{"q": 42, "method": "qwen_guess", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": "Love and Mercy"}
+{"q": 42, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": "4, 1, 7, 9, 10"}
+{"q": 43, "method": "qwen_rewrite", "type": "vibe", "title": "Forrest Gump", "rank": 4, "info": "A man sits on a bench at a bus stop, recounting a metaphorical story about life being like a box of chocolates, where one never knows what one will get, to a group of strangers who are also waiting for transportation."}
+{"q": 43, "method": "qwen_guess", "type": "vibe", "title": "Forrest Gump", "rank": null, "info": "The Shawshank Redemption"}
+{"q": 43, "method": "qwen_rag_anchored", "type": "vibe", "title": "Forrest Gump", "rank": 1, "info": "7, 5, 1, 2, 3"}
+{"q": 44, "method": "qwen_rewrite", "type": "precise", "title": "Inception", "rank": 1, "info": "Cobb directs a team that enters dreamscapes to implant an idea in Robert Fischer's subconscious mind."}
+{"q": 44, "method": "qwen_guess", "type": "precise", "title": "Inception", "rank": 1, "info": "Inception"}
+{"q": 44, "method": "qwen_rag_anchored", "type": "precise", "title": "Inception", "rank": 2, "info": "4, 1, 2, 10, 12"}
+{"q": 45, "method": "qwen_rewrite", "type": "no_names", "title": "Inception", "rank": 3, "info": "A thief is hired to plant an idea within people's dreams instead of stealing secrets, navigating through complex layers of dream sequences within dream sequences."}
+{"q": 45, "method": "qwen_guess", "type": "no_names", "title": "Inception", "rank": 1, "info": "Inception"}
+{"q": 45, "method": "qwen_rag_anchored", "type": "no_names", "title": "Inception", "rank": 1, "info": "4, 1, 2, 7, 10"}
+{"q": 46, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Inception", "rank": 1, "info": "A thief is hired to plant an idea by inserting a subconscious thought into someone's mind. The thief flips a coin to determine if the current situation is a dream, blurring the line between reality and imagination."}
+{"q": 46, "method": "qwen_guess", "type": "wrong_detail", "title": "Inception", "rank": 1, "info": "Inception"}
+{"q": 46, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Inception", "rank": null, "info": "3, 1, 5, 2, 7"}
+{"q": 47, "method": "qwen_rewrite", "type": "vibe", "title": "Inception", "rank": null, "info": "In this movie, a mysterious city begins to fold over itself in an inexplicable manner, causing chaos and confusion among its inhabitants. The film concludes with a spinning top that, despite its simplicity, remains suspended in mid-air, defying gravity and leaving viewers in awe."}
+{"q": 47, "method": "qwen_guess", "type": "vibe", "title": "Inception", "rank": null, "info": "The Iron Giant"}
+{"q": 47, "method": "qwen_rag_anchored", "type": "vibe", "title": "Inception", "rank": null, "info": "1, 4, 9, 10, 5"}
+{"q": 48, "method": "qwen_rewrite", "type": "precise", "title": "Avatar", "rank": 1, "info": "Jake Sully, a disabled marine, joins the Na'vi on the lush alien planet Pandora by controlling an avatar body that allows him to interact with the Na'vi culture and environment."}
+{"q": 48, "method": "qwen_guess", "type": "precise", "title": "Avatar", "rank": 1, "info": "Avatar"}
+{"q": 48, "method": "qwen_rag_anchored", "type": "precise", "title": "Avatar", "rank": 1, "info": "1, 3, 2, 10, 8"}
+{"q": 49, "method": "qwen_rewrite", "type": "no_names", "title": "Avatar", "rank": 1, "info": "A disabled soldier gains control of an alien body on a moon covered in dense jungle terrain and allies with blue-skinned natives to resist a mining company's exploitation of the moon's resources."}
+{"q": 49, "method": "qwen_guess", "type": "no_names", "title": "Avatar", "rank": null, "info": "Aliens: Colonial Invasion"}
+{"q": 49, "method": "qwen_rag_anchored", "type": "no_names", "title": "Avatar", "rank": null, "info": "4, 3, 1, 7, 2"}
+{"q": 50, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": "A disabled soldier gains control of an alien body on a desolate desert planet, aligning himself with the blue natives to oppose a mining company."}
+{"q": 50, "method": "qwen_guess", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": "Alien: Covenant"}
+{"q": 50, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": "4, 2, 1, 3, 12"}
+{"q": 51, "method": "qwen_rewrite", "type": "vibe", "title": "Avatar", "rank": 20, "info": "In this fantasy adventure, tall, blue-skinned humanoid creatures with tails embark on a journey through a glowing forest, riding dragons. The setting is a mystical and enchanted world where these extraordinary beings navigate through magical landscapes."}
+{"q": 51, "method": "qwen_guess", "type": "vibe", "title": "Avatar", "rank": null, "info": "The Cell"}
+{"q": 51, "method": "qwen_rag_anchored", "type": "vibe", "title": "Avatar", "rank": null, "info": "3, 1, 4, 2, 12"}
+{"q": 52, "method": "qwen_rewrite", "type": "precise", "title": "The Godfather", "rank": 1, "info": "In the organized crime world of the 1950s, Michael Corleone, the son of Vito Corleone, takes control of the family business after an assassination attempt on his father's life."}
+{"q": 52, "method": "qwen_guess", "type": "precise", "title": "The Godfather", "rank": 1, "info": "The Godfather"}
+{"q": 52, "method": "qwen_rag_anchored", "type": "precise", "title": "The Godfather", "rank": 1, "info": "1, 2, 3, 12, 15"}
+{"q": 53, "method": "qwen_rewrite", "type": "no_names", "title": "The Godfather", "rank": null, "info": "The story follows an aging mafia boss whose youngest son, a war hero, reluctantly takes on the role of head of the crime family."}
+{"q": 53, "method": "qwen_guess", "type": "no_names", "title": "The Godfather", "rank": null, "info": "The Sopranos"}
+{"q": 53, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Godfather", "rank": null, "info": "1, 2, 12, 11, 10"}
+{"q": 54, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": "The story follows an aging Irish gang boss whose youngest son, a war hero, reluctantly takes over as the head of the crime family."}
+{"q": 54, "method": "qwen_guess", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": "The Irishman"}
+{"q": 54, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": "1, 2, 3, 4, 7"}
+{"q": 55, "method": "qwen_rewrite", "type": "vibe", "title": "The Godfather", "rank": null, "info": "In this old gangster movie, a recently released convict wakes up to find a horse's head in his bed, believing it to be a practical joke, only to realize it was part of a dangerous scheme where he is offered a seemingly impossible deal."}
+{"q": 55, "method": "qwen_guess", "type": "vibe", "title": "The Godfather", "rank": null, "info": "Once Upon a Time in America"}
+{"q": 55, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Godfather", "rank": null, "info": "2, 9"}
+{"q": 56, "method": "qwen_rewrite", "type": "precise", "title": "Home Alone", "rank": 1, "info": "Kevin McCallister is left home alone during the Christmas holiday and tries to protect his home from the unwanted visits of his two juvenile delinquent friends, Harry and Marv."}
+{"q": 56, "method": "qwen_guess", "type": "precise", "title": "Home Alone", "rank": 1, "info": "Home Alone"}
+{"q": 56, "method": "qwen_rag_anchored", "type": "precise", "title": "Home Alone", "rank": 1, "info": "1, 2, 12, 3, 11"}
+{"q": 57, "method": "qwen_rewrite", "type": "no_names", "title": "Home Alone", "rank": 1, "info": "An 8-year-old boy is left alone at home while his family travels to Paris for Christmas. He manages to fend off two burglars who attempt to break into his house, demonstrating resourcefulness and bravery in the face of danger."}
+{"q": 57, "method": "qwen_guess", "type": "no_names", "title": "Home Alone", "rank": null, "info": "The Kid Who Would Be King"}
+{"q": 57, "method": "qwen_rag_anchored", "type": "no_names", "title": "Home Alone", "rank": 1, "info": "1, 4, 5, 3, 2"}
+{"q": 58, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Home Alone", "rank": 1, "info": "An 8-year-old boy is left alone at home while his family goes on a summer camping trip. He discovers two burglars attempting to break into his house and manages to fend them off, protecting his home."}
+{"q": 58, "method": "qwen_guess", "type": "wrong_detail", "title": "Home Alone", "rank": null, "info": "Goosebumps"}
+{"q": 58, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Home Alone", "rank": 2, "info": "4, 10"}
+{"q": 59, "method": "qwen_rewrite", "type": "vibe", "title": "Home Alone", "rank": null, "info": "In this Christmas comedy, a young boy accidentally applies aftershave to his face, causing him to scream uncontrollably. Believing he is possessed by a demon, he sets up traps using paint cans around the house, leading to chaotic and humorous situations."}
+{"q": 59, "method": "qwen_guess", "type": "vibe", "title": "Home Alone", "rank": null, "info": "A Christmas Story"}
+{"q": 59, "method": "qwen_rag_anchored", "type": "vibe", "title": "Home Alone", "rank": null, "info": "3, 5, 10, 2, 4"}
+{"q": 60, "method": "qwen_rewrite", "type": "precise", "title": "Up", "rank": 1, "info": "Carl Fredricksen, an elderly man, flies his enormous, colorful house equipped with balloons to the remote and picturesque location of Paradise Falls, with the help and guidance of the young boy scout, Russell."}
+{"q": 60, "method": "qwen_guess", "type": "precise", "title": "Up", "rank": 1, "info": "Up"}
+{"q": 60, "method": "qwen_rag_anchored", "type": "precise", "title": "Up", "rank": 2, "info": "4, 1, 3, 7, 2"}
+{"q": 61, "method": "qwen_rewrite", "type": "no_names", "title": "Up", "rank": 3, "info": "A grumpy widower ties thousands of balloons to his house and embarks on a flight to South America with the help of a young scout who sneaks aboard, overcoming various challenges and obstacles along the way."}
+{"q": 61, "method": "qwen_guess", "type": "no_names", "title": "Up", "rank": 1, "info": "Up"}
+{"q": 61, "method": "qwen_rag_anchored", "type": "no_names", "title": "Up", "rank": 2, "info": "4, 2, 1, 5, 6"}
+{"q": 62, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Up", "rank": 5, "info": "A grumpy old widower ties thousands of balloons to his house and embarks on a flight to Africa with the help of a young scout who sneaks into his home, unaware of the daring plan to circumnavigate the globe."}
+{"q": 62, "method": "qwen_guess", "type": "wrong_detail", "title": "Up", "rank": 1, "info": "Up"}
+{"q": 62, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Up", "rank": 5, "info": "4, 5, 1, 3, 2"}
+{"q": 63, "method": "qwen_rewrite", "type": "vibe", "title": "Up", "rank": null, "info": "This animated movie features a talking dog as the main character, set in a colorful world filled with balloons. Viewers are moved to tears within the first ten minutes, creating an emotional journey for the audience."}
+{"q": 63, "method": "qwen_guess", "type": "vibe", "title": "Up", "rank": 1, "info": "Up"}
+{"q": 63, "method": "qwen_rag_anchored", "type": "vibe", "title": "Up", "rank": null, "info": "4, 7, 1, 3, 2"}
+{"q": 64, "method": "qwen_rewrite", "type": "precise", "title": "Frozen", "rank": 1, "info": "Anna sets out to locate her sister Elsa, whose icy powers have plunged the kingdom of Arendelle into a perpetual winter."}
+{"q": 64, "method": "qwen_guess", "type": "precise", "title": "Frozen", "rank": 1, "info": "Frozen"}
+{"q": 64, "method": "qwen_rag_anchored", "type": "precise", "title": "Frozen", "rank": 1, "info": "1, 4, 3, 12, 7"}
+{"q": 65, "method": "qwen_rewrite", "type": "no_names", "title": "Frozen", "rank": 3, "info": "A young princess with magical ice powers accidentally freezes her kingdom, leading her to flee. Her younger sister sets out to rescue her and bring her back to her kingdom."}
+{"q": 65, "method": "qwen_guess", "type": "no_names", "title": "Frozen", "rank": 1, "info": "Frozen"}
+{"q": 65, "method": "qwen_rag_anchored", "type": "no_names", "title": "Frozen", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 66, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Frozen", "rank": 3, "info": "A young princess with magical ice powers accidentally freezes her kingdom, leading her to flee. Her younger brother sets out to rescue her and bring her back to her kingdom."}
+{"q": 66, "method": "qwen_guess", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": "Frozen"}
+{"q": 66, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": "1, 4, 5, 2, 3"}
+{"q": 67, "method": "qwen_rewrite", "type": "vibe", "title": "Frozen", "rank": null, "info": "This Disney movie features a young princess who sings the iconic \"Let It Go\" and encounters a humorous snowman character who comes to life, setting the stage for an adventurous and heartwarming journey through a magical winter world."}
+{"q": 67, "method": "qwen_guess", "type": "vibe", "title": "Frozen", "rank": 1, "info": "Frozen"}
+{"q": 67, "method": "qwen_rag_anchored", "type": "vibe", "title": "Frozen", "rank": null, "info": "5, 9, 1, 6, 2"}
+{"q": 68, "method": "qwen_rewrite", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": "FBI trainee Clarice Starling seeks the assistance of renowned psychiatrist and cannibalistic serial killer Hannibal Lecter to catch the notorious serial killer known as Buffalo Bill."}
+{"q": 68, "method": "qwen_guess", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": "The Silence of the Lambs"}
+{"q": 68, "method": "qwen_rag_anchored", "type": "precise", "title": "The Silence of the Lambs", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 69, "method": "qwen_rewrite", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": "A young FBI trainee seeks assistance from a imprisoned cannibal psychiatrist to catch a serial killer who skins women, combining elements of psychological thriller and dark comedy."}
+{"q": 69, "method": "qwen_guess", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": "The Silence of the Lambs"}
+{"q": 69, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": "1, 3, 2, 4, 5"}
+{"q": 70, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 2, "info": "A young FBI trainee seeks assistance from a imprisoned cannibal psychiatrist to catch a serial killer who kidnaps children, combining elements of psychological thriller and dark comedy."}
+{"q": 70, "method": "qwen_guess", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 1, "info": "The Silence of the Lambs"}
+{"q": 70, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 2, "info": "4, 2, 1, 3, 12"}
+{"q": 71, "method": "qwen_rewrite", "type": "vibe", "title": "The Silence of the Lambs", "rank": null, "info": "In a glass-walled cell, a man in a mask speaks to the camera, discussing the fava beans and Chianti scenario, creating a tense and unsettling atmosphere in a dark, isolated setting."}
+{"q": 71, "method": "qwen_guess", "type": "vibe", "title": "The Silence of the Lambs", "rank": 1, "info": "The Silence of the Lambs"}
+{"q": 71, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Silence of the Lambs", "rank": null, "info": "4, 1, 7, 3, 2"}
+{"q": 72, "method": "qwen_rewrite", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "Elliott forms a bond with E.T., an alien visitor stranded on Earth, and together they attempt to make contact with E.T.'s home planet."}
+{"q": 72, "method": "qwen_guess", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "E.T.: The Extra-Terrestrial"}
+{"q": 72, "method": "qwen_rag_anchored", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "1, 2, 12, 3, 11"}
+{"q": 73, "method": "qwen_rewrite", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 2, "info": "A solitary boy hides a stranded alien in his home while assisting the creature in contacting its spaceship. Scientists, unaware of the boy's involvement, hunt the alien, leading to a series of events that challenge the boy's understanding of his new found responsibility and the alien's origins."}
+{"q": 73, "method": "qwen_guess", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "Invasion Earth: Vengeance of the Alien Kids"}
+{"q": 73, "method": "qwen_rag_anchored", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 2, "info": "4, 1, 3, 12, 7"}
+{"q": 74, "method": "qwen_rewrite", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "A solitary girl hides a stranded alien in her home, assisting him in contacting his spacecraft as scientists search for and attempt to capture or contain the alien."}
+{"q": 74, "method": "qwen_guess", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "Invasion of the Body Snatchers"}
+{"q": 74, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "1, 4, 12, 7, 3"}
+{"q": 75, "method": "qwen_rewrite", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "In this story, a group of children ride bicycles across a full moonlit sky, while their parents anxiously watch from home, longing for their children's safe return."}
+{"q": 75, "method": "qwen_guess", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "E.T. The Extra-Terrestrial"}
+{"q": 75, "method": "qwen_rag_anchored", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "3, 9, 10, 1, 4"}
+{"q": 76, "method": "qwen_rewrite", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "Luke Skywalker joins forces with Obi-Wan Kenobi, Han Solo, and Princess Leia to destroy the Death Star."}
+{"q": 76, "method": "qwen_guess", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "A New Hope"}
+{"q": 76, "method": "qwen_rag_anchored", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 77, "method": "qwen_rewrite", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "A farm boy joins an old knight, a cunning smuggler, and a princess to thwart an evil empire's planet-destroying space station."}
+{"q": 77, "method": "qwen_guess", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "Clash of the Titans"}
+{"q": 77, "method": "qwen_rag_anchored", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 78, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 2, "info": "A young soldier joins forces with an old knight, a cunning smuggler, and a royal princess to stop an evil empire's destructive space station that threatens to destroy their planet."}
+{"q": 78, "method": "qwen_guess", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "Clash of the Titans"}
+{"q": 78, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 2, "info": "4, 1, 2, 12, 5"}
+{"q": 79, "method": "qwen_rewrite", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "In a distant galaxy, a lone warrior clad in black armor fights through treacherous landscapes, his breathing heavy and his glowing swords reflecting the harsh sunlight. Encounters with alien creatures and a final showdown with an evil force wielder test his strength and resolve, as the iconic phrase \"May the Force be with you\" echoes through the epic battle."}
+{"q": 79, "method": "qwen_guess", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "Star Wars"}
+{"q": 79, "method": "qwen_rag_anchored", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "4, 8, 1, 10, 2"}
+{"q": 80, "method": "qwen_rewrite", "type": "precise", "title": "The Wizard of Oz", "rank": 2, "info": "Dorothy, a young girl, is swept away by a tornado to the magical land of Oz. She embarks on a journey with the Scarecrow, Tin Man, and Lion, following the yellow brick road to find her way back home."}
+{"q": 80, "method": "qwen_guess", "type": "precise", "title": "The Wizard of Oz", "rank": 1, "info": "The Wizard of Oz"}
+{"q": 80, "method": "qwen_rag_anchored", "type": "precise", "title": "The Wizard of Oz", "rank": 1, "info": "3, 1, 2, 5, 6"}
+{"q": 81, "method": "qwen_rewrite", "type": "no_names", "title": "The Wizard of Oz", "rank": 2, "info": "A young girl from a Kansas farm is caught in a tornado and transported to a magical land, where she embarks on an adventure with a scarecrow, a tin man, and a lion to find a wizard."}
+{"q": 81, "method": "qwen_guess", "type": "no_names", "title": "The Wizard of Oz", "rank": 1, "info": "The Wizard of Oz"}
+{"q": 81, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Wizard of Oz", "rank": 1, "info": "3, 1, 5, 12, 7"}
+{"q": 82, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 3, "info": "A young girl from a Kansas farm is swept away by a flood to a mysterious magical land, where she embarks on a journey with a scarecrow, a tin man, and a cowardly lion to find a wizard."}
+{"q": 82, "method": "qwen_guess", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 1, "info": "The Wizard of Oz"}
+{"q": 82, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 1, "info": "4, 1, 3, 10, 2"}
+{"q": 83, "method": "qwen_rewrite", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": "In this old musical, set in a fantastical world, a young girl with ruby slippers embarks on a journey home, encountering magical flying monkeys along the way."}
+{"q": 83, "method": "qwen_guess", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": "The Wizard of Oz"}
+{"q": 83, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": "1, 3, 2, 4, 5"}
+{"q": 84, "method": "qwen_rewrite", "type": "precise", "title": "Psycho", "rank": 1, "info": "Marion Crane, a secretary, steals money from her employer and stops at the Bates Motel, a secluded motel run by the reclusive and unstable Norman Bates, in an attempt to escape her financial troubles."}
+{"q": 84, "method": "qwen_guess", "type": "precise", "title": "Psycho", "rank": 1, "info": "Psycho"}
+{"q": 84, "method": "qwen_rag_anchored", "type": "precise", "title": "Psycho", "rank": 2, "info": "2, 1, 3, 4, 5"}
+{"q": 85, "method": "qwen_rewrite", "type": "no_names", "title": "Psycho", "rank": 1, "info": "A secretary embezzles money from her boss and stays at a lonely motel. She is later murdered in the shower."}
+{"q": 85, "method": "qwen_guess", "type": "no_names", "title": "Psycho", "rank": null, "info": "Se7en"}
+{"q": 85, "method": "qwen_rag_anchored", "type": "no_names", "title": "Psycho", "rank": 2, "info": "3, 1, 12, 10, 4"}
+{"q": 86, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Psycho", "rank": 1, "info": "A secretary embezzles money from her boss and checks into a motel, only to be murdered in the motel's swimming pool."}
+{"q": 86, "method": "qwen_guess", "type": "wrong_detail", "title": "Psycho", "rank": null, "info": "Office Doodles"}
+{"q": 86, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Psycho", "rank": 2, "info": "4, 1, 10, 2, 5"}
+{"q": 87, "method": "qwen_rewrite", "type": "vibe", "title": "Psycho", "rank": null, "info": "This black-and-white horror film features a tense and eerie setting, with frequent screeching violins and is renowned for its iconic shower scene, creating a chilling atmosphere for viewers."}
+{"q": 87, "method": "qwen_guess", "type": "vibe", "title": "Psycho", "rank": null, "info": "Halloween"}
+{"q": 87, "method": "qwen_rag_anchored", "type": "vibe", "title": "Psycho", "rank": null, "info": "3, 9, 1, 10, 11"}
+{"q": 88, "method": "qwen_rewrite", "type": "precise", "title": "Ratatouille", "rank": 1, "info": "In the bustling city of Paris, Remy, a clever rat, assists Chef Gusteau's sous-chef, Gruoch Linguini, in learning to cook at Gusteau's renowned restaurant. Together, they navigate the challenges of culinary arts, blending their unique skills to impress the restaurant's patrons."}
+{"q": 88, "method": "qwen_guess", "type": "precise", "title": "Ratatouille", "rank": 1, "info": "La Ratatouille"}
+{"q": 88, "method": "qwen_rag_anchored", "type": "precise", "title": "Ratatouille", "rank": 1, "info": "1, 3, 4, 2, 5"}
+{"q": 89, "method": "qwen_rewrite", "type": "no_names", "title": "Ratatouille", "rank": 1, "info": "In a Parisian restaurant, a small rat dreams of becoming a chef. Hiding under the hat of a clumsy kitchen worker, the rat manipulates the worker's actions to cook elaborate dishes, unaware of the worker's obliviousness to the rat's presence."}
+{"q": 89, "method": "qwen_guess", "type": "no_names", "title": "Ratatouille", "rank": null, "info": "Chez Panckage"}
+{"q": 89, "method": "qwen_rag_anchored", "type": "no_names", "title": "Ratatouille", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 90, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Ratatouille", "rank": 1, "info": "In a London restaurant, a small rat dreams of becoming a chef. Hiding under the hat of a clumsy kitchen worker, the rat manipulates the worker to cook, unaware of the worker's presence."}
+{"q": 90, "method": "qwen_guess", "type": "wrong_detail", "title": "Ratatouille", "rank": null, "info": "Night at the Museum: The Cookbook Incident"}
+{"q": 90, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Ratatouille", "rank": 2, "info": "4, 1, 12, 10, 2"}
+{"q": 91, "method": "qwen_rewrite", "type": "vibe", "title": "Ratatouille", "rank": null, "info": "In this animated film, a grumpy food critic named Mr. Grumble tastes a simple vegetable dish and is transported through flashbacks to his childhood, revealing the origins of his grumpiness and his strained relationship with his parents."}
+{"q": 91, "method": "qwen_guess", "type": "vibe", "title": "Ratatouille", "rank": null, "info": "Grinch"}
+{"q": 91, "method": "qwen_rag_anchored", "type": "vibe", "title": "Ratatouille", "rank": null, "info": "4, 6, 7, 8, 1"}
+{"q": 92, "method": "qwen_rewrite", "type": "precise", "title": "WALL-E", "rank": 1, "info": "WALL-E, a neglected trash-compacting robot, falls in love with EVE, a lively robot companion, and embarks on a journey to the Axiom spaceship, where he hopes to find a companion like EVE."}
+{"q": 92, "method": "qwen_guess", "type": "precise", "title": "WALL-E", "rank": null, "info": "Up"}
+{"q": 92, "method": "qwen_rag_anchored", "type": "precise", "title": "WALL-E", "rank": 2, "info": "4, 1, 12, 3, 2"}
+{"q": 93, "method": "qwen_rewrite", "type": "no_names", "title": "WALL-E", "rank": 1, "info": "In a desolate, polluted Earth, a lonely robot tasked with cleaning up the wasteland falls in love with a sleek robot sent to find and cultivate plant life."}
+{"q": 93, "method": "qwen_guess", "type": "no_names", "title": "WALL-E", "rank": null, "info": "Short Circuit"}
+{"q": 93, "method": "qwen_rag_anchored", "type": "no_names", "title": "WALL-E", "rank": 2, "info": "4, 1, 3, 10, 2"}
+{"q": 94, "method": "qwen_rewrite", "type": "wrong_detail", "title": "WALL-E", "rank": 8, "info": "In a desolate, polluted Earth, a lonely robot tasked with cleaning up the wasteland falls in love with a sleek, advanced robot sent to find fresh water."}
+{"q": 94, "method": "qwen_guess", "type": "wrong_detail", "title": "WALL-E", "rank": null, "info": "Short Circuit"}
+{"q": 94, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "WALL-E", "rank": 1, "info": "2, 3, 1, 10, 4"}
+{"q": 95, "method": "qwen_rewrite", "type": "vibe", "title": "WALL-E", "rank": null, "info": "The story takes place in a quiet, somewhat dystopian future where a rusty robot named Rusty watches an old musical on a screen. Rusty also keeps a small cockroach as a companion, observing the world through the lens of the screen and the small insect's movements."}
+{"q": 95, "method": "qwen_guess", "type": "vibe", "title": "WALL-E", "rank": null, "info": "Short Circuit"}
+{"q": 95, "method": "qwen_rag_anchored", "type": "vibe", "title": "WALL-E", "rank": null, "info": "4, 1, 6, 9, 10"}
+{"q": 96, "method": "qwen_rewrite", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": "Malcolm Crowe, a child psychologist, begins treating Cole Sear, a young boy who claims to see and communicate with the dead, in a small town setting."}
+{"q": 96, "method": "qwen_guess", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": "The Sixth Sense"}
+{"q": 96, "method": "qwen_rag_anchored", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": "1, 12, 3, 2, 5"}
+{"q": 97, "method": "qwen_rewrite", "type": "no_names", "title": "The Sixth Sense", "rank": 5, "info": "A child psychologist assists a frightened young boy who claims to see ghosts, helping the boy navigate his fears and learn to cope with his supernatural experiences in a supportive therapeutic environment."}
+{"q": 97, "method": "qwen_guess", "type": "no_names", "title": "The Sixth Sense", "rank": null, "info": "Ghostbusters"}
+{"q": 97, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Sixth Sense", "rank": 2, "info": "4, 1, 3, 12, 2"}
+{"q": 98, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Sixth Sense", "rank": null, "info": "A priest assists a frightened young boy who claims to see ghosts, navigating the boy through his fears and helping him understand his experiences in a supportive and comforting manner."}
+{"q": 98, "method": "qwen_guess", "type": "wrong_detail", "title": "The Sixth Sense", "rank": 1, "info": "The Sixth Sense"}
+{"q": 98, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Sixth Sense", "rank": null, "info": "3, 5, 1, 2, 9"}
+{"q": 99, "method": "qwen_rewrite", "type": "vibe", "title": "The Sixth Sense", "rank": null, "info": "The movie centers around a young boy who whispers the chilling phrase \"I see dead people\" in a seemingly normal suburban household. As the story unfolds, it becomes clear that the boy is actually communicating with the spirit of a deceased family member, leading to a shocking and unexpected twist ending."}
+{"q": 99, "method": "qwen_guess", "type": "vibe", "title": "The Sixth Sense", "rank": 1, "info": "The Sixth Sense"}
+{"q": 99, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Sixth Sense", "rank": null, "info": "3, 10, 2, 8, 5"}
+{"q": 100, "method": "qwen_rewrite", "type": "precise", "title": "Gravity", "rank": 2, "info": "Ryan Stone and Matt Kowalski are stranded in space after debris from a destroyed space shuttle damages their spacecraft, forcing them to navigate through dangerous debris fields and fend off hostile alien creatures."}
+{"q": 100, "method": "qwen_guess", "type": "precise", "title": "Gravity", "rank": null, "info": "The Dish with Matt Kowalski"}
+{"q": 100, "method": "qwen_rag_anchored", "type": "precise", "title": "Gravity", "rank": 1, "info": "1, 2, 1, 7, 3"}
+{"q": 101, "method": "qwen_rewrite", "type": "no_names", "title": "Gravity", "rank": 2, "info": "Two astronauts find themselves stranded in space after debris from a destroyed shuttle leaves them stranded. The woman must navigate the challenges of returning to Earth alone, facing the harsh conditions of space and the isolation of her situation."}
+{"q": 101, "method": "qwen_guess", "type": "no_names", "title": "Gravity", "rank": null, "info": "Ad Astra"}
+{"q": 101, "method": "qwen_rag_anchored", "type": "no_names", "title": "Gravity", "rank": 2, "info": "1, 2, 4, 3, 7"}
+{"q": 102, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Gravity", "rank": 3, "info": "Two astronauts find themselves stranded in space after a solar storm damages their spacecraft. The woman must navigate the challenges of returning to Earth alone, facing the harsh conditions of space and the isolation of her situation."}
+{"q": 102, "method": "qwen_guess", "type": "wrong_detail", "title": "Gravity", "rank": null, "info": "The Martian"}
+{"q": 102, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Gravity", "rank": null, "info": "4, 7, 3, 1, 8"}
+{"q": 103, "method": "qwen_rewrite", "type": "vibe", "title": "Gravity", "rank": 9, "info": "In a tense sci-fi film, a lone woman, confined to a small spacecraft, struggles to survive as her oxygen supply dwindles, with minimal interaction from other characters, creating a sense of isolation and urgency."}
+{"q": 103, "method": "qwen_guess", "type": "vibe", "title": "Gravity", "rank": 1, "info": "Gravity"}
+{"q": 103, "method": "qwen_rag_anchored", "type": "vibe", "title": "Gravity", "rank": null, "info": "1, 4, 6, 12, 10"}
+{"q": 104, "method": "qwen_rewrite", "type": "precise", "title": "The Truman Show", "rank": 1, "info": "Truman Burbank, unaware that his entire life is being filmed as a TV series, gradually uncovers the truth about Seahaven, his seemingly perfect hometown, revealing it to be a massive production designed to entertain viewers."}
+{"q": 104, "method": "qwen_guess", "type": "precise", "title": "The Truman Show", "rank": 1, "info": "The Truman Show"}
+{"q": 104, "method": "qwen_rag_anchored", "type": "precise", "title": "The Truman Show", "rank": 2, "info": "4, 1, 3, 5, 6"}
+{"q": 105, "method": "qwen_rewrite", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": "The protagonist, a man, uncovers that his seemingly ordinary life is actually a reality TV show filmed within a massive dome structure, revealing that all the people he interacts with are in fact actors."}
+{"q": 105, "method": "qwen_guess", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": "The Truman Show"}
+{"q": 105, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Truman Show", "rank": 2, "info": "4, 1, 12, 10, 2"}
+{"q": 106, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": "A man uncovers that his seemingly ordinary life on a desert island is actually a reality TV show, with everyone around him playing their roles as actors."}
+{"q": 106, "method": "qwen_guess", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": "The Truman Show"}
+{"q": 106, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": "1, 12, 10, 2, 8"}
+{"q": 107, "method": "qwen_rewrite", "type": "vibe", "title": "The Truman Show", "rank": null, "info": "In this comedy, a man is sailing on a boat when a stage light from a passing skydiving performance accidentally falls from the sky and hits the painted wall of the sky, causing the man's boat to collide with it, leading to a series of comedic events."}
+{"q": 107, "method": "qwen_guess", "type": "vibe", "title": "The Truman Show", "rank": null, "info": "The Hangover"}
+{"q": 107, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Truman Show", "rank": null, "info": "4, 1, 3, 10, 2"}
+{"q": 108, "method": "qwen_rewrite", "type": "precise", "title": "Cast Away", "rank": 1, "info": "Chuck Noland, a FedEx employee, is stranded on a remote island after a plane crash. He befriends a volleyball named Wilson and navigates the challenges of survival and solitude."}
+{"q": 108, "method": "qwen_guess", "type": "precise", "title": "Cast Away", "rank": 1, "info": "Cast Away"}
+{"q": 108, "method": "qwen_rag_anchored", "type": "precise", "title": "Cast Away", "rank": 2, "info": "4, 1, 3, 12, 2"}
+{"q": 109, "method": "qwen_rewrite", "type": "no_names", "title": "Cast Away", "rank": 1, "info": "A delivery company worker, surviving after a plane crash, lives alone on a deserted island for years, conversing with a volleyball as his only companion."}
+{"q": 109, "method": "qwen_guess", "type": "no_names", "title": "Cast Away", "rank": null, "info": "The Boat\ufe0e\ufe0f"}
+{"q": 109, "method": "qwen_rag_anchored", "type": "no_names", "title": "Cast Away", "rank": 2, "info": "4, 1, 3, 7, 5"}
+{"q": 110, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Cast Away", "rank": 2, "info": "A delivery company worker survives a shipwreck and spends years living alone on a deserted island, conversing with a volleyball as his only companion."}
+{"q": 110, "method": "qwen_guess", "type": "wrong_detail", "title": "Cast Away", "rank": null, "info": "The Boat\ufe0e\u2081"}
+{"q": 110, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Cast Away", "rank": 2, "info": "3, 8, 5, 10, 2"}
+{"q": 111, "method": "qwen_rewrite", "type": "vibe", "title": "Cast Away", "rank": 2, "info": "In this movie, a man on an isolated island desperately tries to retrieve his floating volleyball, screaming for help as he struggles against the waves and strong winds."}
+{"q": 111, "method": "qwen_guess", "type": "vibe", "title": "Cast Away", "rank": null, "info": "Crazy People"}
+{"q": 111, "method": "qwen_rag_anchored", "type": "vibe", "title": "Cast Away", "rank": 1, "info": "1, 3, 5, 9, 10"}
+{"q": 112, "method": "qwen_rewrite", "type": "precise", "title": "Interstellar", "rank": 2, "info": "Cooper leaves his daughter Murph to pilot the Endurance through a wormhole to a distant planet in search of a new home for humanity."}
+{"q": 112, "method": "qwen_guess", "type": "precise", "title": "Interstellar", "rank": 1, "info": "Interstellar"}
+{"q": 112, "method": "qwen_rag_anchored", "type": "precise", "title": "Interstellar", "rank": null, "info": "1, 1, 6, 1, 1"}
+{"q": 113, "method": "qwen_rewrite", "type": "no_names", "title": "Interstellar", "rank": 1, "info": "A farmer and former pilot, desperate as crops fail on a dying Earth, embark on a perilous journey through a wormhole in search of a new home for humanity."}
+{"q": 113, "method": "qwen_guess", "type": "no_names", "title": "Interstellar", "rank": null, "info": "Dune Planet"}
+{"q": 113, "method": "qwen_rag_anchored", "type": "no_names", "title": "Interstellar", "rank": 2, "info": "4, 1, 12, 3, 7"}
+{"q": 114, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Interstellar", "rank": 2, "info": "In a desolate future Earth where crops fail due to environmental collapse, a seasoned farmer and former pilot embarks on a perilous journey to Mars in search of a new home for humanity."}
+{"q": 114, "method": "qwen_guess", "type": "wrong_detail", "title": "Interstellar", "rank": null, "info": "The Dying Earth"}
+{"q": 114, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Interstellar", "rank": 3, "info": "1, 5, 2, 12, 8"}
+{"q": 115, "method": "qwen_rewrite", "type": "vibe", "title": "Interstellar", "rank": null, "info": "A space adventure film features a planet with giant waves and a black hole, alongside a father's emotional journey as he watches video messages from his children."}
+{"q": 115, "method": "qwen_guess", "type": "vibe", "title": "Interstellar", "rank": 1, "info": "Interstellar"}
+{"q": 115, "method": "qwen_rag_anchored", "type": "vibe", "title": "Interstellar", "rank": null, "info": "3, 2, 10, 5, 9"}
+{"q": 116, "method": "qwen_rewrite", "type": "precise", "title": "Shrek", "rank": 1, "info": "In the land of Far Far Away, Shrek, the wise and grumpy ogre, along with his loyal sidekick Donkey, embark on a quest to rescue Princess Fiona from Lord Farquaad, who unjustly imprisons her in a tower. They must navigate through various challenges to free her from the dragon's grasp."}
+{"q": 116, "method": "qwen_guess", "type": "precise", "title": "Shrek", "rank": 1, "info": "Shrek"}
+{"q": 116, "method": "qwen_rag_anchored", "type": "precise", "title": "Shrek", "rank": 1, "info": "1, 4, 2, 3, 12"}
+{"q": 117, "method": "qwen_rewrite", "type": "no_names", "title": "Shrek", "rank": 1, "info": "In a swampy setting, a grumpy green ogre and a talking donkey embark on a quest to rescue a princess from a dragon-protected castle to reclaim his lost swamp territory."}
+{"q": 117, "method": "qwen_guess", "type": "no_names", "title": "Shrek", "rank": null, "info": "Mulan"}
+{"q": 117, "method": "qwen_rag_anchored", "type": "no_names", "title": "Shrek", "rank": 1, "info": "1, 3, 2, 4, 7"}
+{"q": 118, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Shrek", "rank": 1, "info": "In a swampy setting, a grumpy green ogre and a wise-talking donkey team up to rescue a captured princess from a witch's tower to reclaim the ogre's lost swamp land."}
+{"q": 118, "method": "qwen_guess", "type": "wrong_detail", "title": "Shrek", "rank": null, "info": "Mulan"}
+{"q": 118, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Shrek", "rank": 1, "info": "1, 4, 12, 11, 10"}
+{"q": 119, "method": "qwen_rewrite", "type": "vibe", "title": "Shrek", "rank": 5, "info": "In this animated fairy tale parody, a gingerbread man is the main character who finds himself interrogated by various characters in a whimsical setting. Meanwhile, a larger-than-life figure resides in a swamp, adding to the fantastical elements of the story."}
+{"q": 119, "method": "qwen_guess", "type": "vibe", "title": "Shrek", "rank": 1, "info": "Shrek"}
+{"q": 119, "method": "qwen_rag_anchored", "type": "vibe", "title": "Shrek", "rank": null, "info": "1, 2, 3, 4, 5"}
+{"q": 120, "method": "qwen_rewrite", "type": "precise", "title": "The Dark Knight", "rank": 3, "info": "In Gotham, Batman, District Attorney Harvey Dent, and Police Commissioner James Gordon confront the Joker, a notorious villain known for his chaotic and deadly schemes."}
+{"q": 120, "method": "qwen_guess", "type": "precise", "title": "The Dark Knight", "rank": 1, "info": "The Dark Knight"}
+{"q": 120, "method": "qwen_rag_anchored", "type": "precise", "title": "The Dark Knight", "rank": 2, "info": "4, 1, 2, 12, 11"}
+{"q": 121, "method": "qwen_rewrite", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": "A masked vigilante and a district attorney work together to stop a chaotic criminal, who appears as a clown-faced terrorizing the city."}
+{"q": 121, "method": "qwen_guess", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": "Birdman"}
+{"q": 121, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": "4, 1, 2, 12, 3"}
+{"q": 122, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": "A masked vigilante and a district attorney work together to stop a criminal who terrorizes the city by solving complex riddles."}
+{"q": 122, "method": "qwen_guess", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": "Masked Rider"}
+{"q": 122, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": "4, 1, 12, 11, 10"}
+{"q": 123, "method": "qwen_rewrite", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": "In this superhero movie, a serious and menacing villain performs a seemingly harmless magic trick using a pencil, setting the stage for a tense and unexpected confrontation."}
+{"q": 123, "method": "qwen_guess", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": "Deadpool"}
+{"q": 123, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": "4, 1, 2, 9, 10"}
+{"q": 124, "method": "qwen_rewrite", "type": "precise", "title": "Mean Girls", "rank": 1, "info": "Cady Heron, a young girl raised in Africa, moves to North Shore High and, using her charm and strategic mind, infiltrates the popular clique led by Regina George, known as the Plastics."}
+{"q": 124, "method": "qwen_guess", "type": "precise", "title": "Mean Girls", "rank": 1, "info": "Mean Girls"}
+{"q": 124, "method": "qwen_rag_anchored", "type": "precise", "title": "Mean Girls", "rank": 2, "info": "4, 1, 7, 3, 2"}
+{"q": 125, "method": "qwen_rewrite", "type": "no_names", "title": "Mean Girls", "rank": 1, "info": "A teenage girl, homeschooled in Africa, transfers to an American high school where she becomes involved with a group of popular and mean girls."}
+{"q": 125, "method": "qwen_guess", "type": "no_names", "title": "Mean Girls", "rank": null, "info": "Clueless"}
+{"q": 125, "method": "qwen_rag_anchored", "type": "no_names", "title": "Mean Girls", "rank": 1, "info": "1, 3, 4, 2, 5"}
+{"q": 126, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Mean Girls", "rank": 2, "info": "A teenage girl homeschooled in India transitions to an American high school and becomes involved with a group of popular and mean girls."}
+{"q": 126, "method": "qwen_guess", "type": "wrong_detail", "title": "Mean Girls", "rank": null, "info": "Clueless"}
+{"q": 126, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Mean Girls", "rank": 1, "info": "2, 1, 3, 4, 5"}
+{"q": 127, "method": "qwen_rewrite", "type": "vibe", "title": "Mean Girls", "rank": 4, "info": "The story takes place in a high school where a group of friends, known for their quirky sense of humor, decides to wear pink on Wednesdays as a secret. They also maintain a \"burn book,\" a journal where they record embarrassing or funny moments about their classmates. These events bring them closer together while also causing tension with other students."}
+{"q": 127, "method": "qwen_guess", "type": "vibe", "title": "Mean Girls", "rank": null, "info": "Bring It Now"}
+{"q": 127, "method": "qwen_rag_anchored", "type": "vibe", "title": "Mean Girls", "rank": null, "info": "4, 1, 3, 2, 7"}
+{"q": 128, "method": "qwen_rewrite", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": "Katniss Everdeen, in place of her sister Prim, volunteers to participate in the Hunger Games alongside Peeta, a fellow tribute from their district."}
+{"q": 128, "method": "qwen_guess", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": "The Hunger Games"}
+{"q": 128, "method": "qwen_rag_anchored", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": "1, 2, 4, 5, 6"}
+{"q": 129, "method": "qwen_rewrite", "type": "no_names", "title": "The Hunger Games", "rank": 4, "info": "In a bleak, dystopian society, a teenage girl volunteers to participate in a televised survival competition on behalf of her sister, a dangerous game pitting teenagers against each other in a fight to the death."}
+{"q": 129, "method": "qwen_guess", "type": "no_names", "title": "The Hunger Games", "rank": 1, "info": "The Hunger Games"}
+{"q": 129, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Hunger Games", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 130, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Hunger Games", "rank": 5, "info": "In a dystopian society, a teenage girl volunteers to participate in a televised survival competition in place of her brother, facing other teens in a deadly game."}
+{"q": 130, "method": "qwen_guess", "type": "wrong_detail", "title": "The Hunger Games", "rank": 1, "info": "The Hunger Games"}
+{"q": 130, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Hunger Games", "rank": 1, "info": "2, 10, 1, 3, 5"}
+{"q": 131, "method": "qwen_rewrite", "type": "vibe", "title": "The Hunger Games", "rank": null, "info": "In this movie, a young girl with a bow and arrow, known for her skill and determination, performs a unique salute with her three fingers, setting off a series of events that challenge her and her community."}
+{"q": 131, "method": "qwen_guess", "type": "vibe", "title": "The Hunger Games", "rank": null, "info": "Catwoman"}
+{"q": 131, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Hunger Games", "rank": null, "info": "3, 10"}
+{"q": 132, "method": "qwen_rewrite", "type": "precise", "title": "Gladiator", "rank": 1, "info": "General Maximus is betrayed by Commodus, the corrupt Roman emperor, and is subsequently enslaved and forced to become a gladiator in the brutal arenas of ancient Rome."}
+{"q": 132, "method": "qwen_guess", "type": "precise", "title": "Gladiator", "rank": 1, "info": "Gladiator"}
+{"q": 132, "method": "qwen_rag_anchored", "type": "precise", "title": "Gladiator", "rank": 2, "info": "4, 1, 3, 12, 2"}
+{"q": 133, "method": "qwen_rewrite", "type": "no_names", "title": "Gladiator", "rank": 1, "info": "A Roman general is betrayed by the emperor's son and has his family murdered. Seeking revenge, he becomes a gladiator and embarks on a journey to confront his enemies."}
+{"q": 133, "method": "qwen_guess", "type": "no_names", "title": "Gladiator", "rank": 1, "info": "Gladiator"}
+{"q": 133, "method": "qwen_rag_anchored", "type": "no_names", "title": "Gladiator", "rank": 2, "info": "4, 1, 5, 7, 6"}
+{"q": 134, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": "A Roman general is betrayed by his own brother and has his family murdered. Seeking revenge, he becomes a gladiator and embarks on a journey of vengeance."}
+{"q": 134, "method": "qwen_guess", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": "Gladiator"}
+{"q": 134, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Gladiator", "rank": 3, "info": "4, 10, 1, 7, 3"}
+{"q": 135, "method": "qwen_rewrite", "type": "vibe", "title": "Gladiator", "rank": 1, "info": "In a historical setting of the ancient Roman Colosseum, a sword fighting movie pits skilled warriors against each other in a series of deadly duels, captivating audiences with its intense and brutal combat scenes."}
+{"q": 135, "method": "qwen_guess", "type": "vibe", "title": "Gladiator", "rank": 1, "info": "Gladiator"}
+{"q": 135, "method": "qwen_rag_anchored", "type": "vibe", "title": "Gladiator", "rank": 1, "info": "1, 2, 12, 3, 15"}
+{"q": 136, "method": "qwen_rewrite", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "Captain Jack Sparrow and Will Turner rescue Elizabeth Swann from Barbossa's cursed pirates in a perilous voyage across the Caribbean."}
+{"q": 136, "method": "qwen_guess", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "Pirates of the Caribbean: Curse of the Black Pearl"}
+{"q": 136, "method": "qwen_rag_anchored", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "1, 2, 12, 3, 4"}
+{"q": 137, "method": "qwen_rewrite", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "An eccentric pirate captain and a blacksmith embark on a perilous journey to rescue the governor's daughter, who has been kidnapped by cursed undead pirates, in a setting that combines the high seas and dark, haunted landscapes."}
+{"q": 137, "method": "qwen_guess", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "Pirates of the Caribbean: Dead Man's Chest"}
+{"q": 137, "method": "qwen_rag_anchored", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 2, "info": "4, 1, 12, 3, 7"}
+{"q": 138, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 2, "info": "An eccentric pirate captain and a blacksmith embark on a quest to rescue the king's daughter, who has been kidnapped by cursed undead pirates, in a setting that combines the high seas and dark, haunted landscapes."}
+{"q": 138, "method": "qwen_guess", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "Pirates of the Caribbean: Dead Man's Chest"}
+{"q": 138, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "3, 7, 1, 4, 2"}
+{"q": 139, "method": "qwen_rewrite", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 3, "info": "In this pirate movie, a crew of undead skeletons comes to life under the moonlight, while a drunken captain with braided hair leads them through dangerous waters."}
+{"q": 139, "method": "qwen_guess", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "Pirates of the Caribbean: Dead Man's Chest"}
+{"q": 139, "method": "qwen_rag_anchored", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 5, "info": "4, 1, 3, 7, 2"}
+{"q": 140, "method": "qwen_rewrite", "type": "precise", "title": "Monsters, Inc.", "rank": 1, "info": "Sulley and Mike Wazowski, the owners of Monsters University and Monstropolis, inadvertently allow a human girl named Boo into their world, leading to a series of unexpected events and adventures."}
+{"q": 140, "method": "qwen_guess", "type": "precise", "title": "Monsters, Inc.", "rank": null, "info": "Monsters University"}
+{"q": 140, "method": "qwen_rag_anchored", "type": "precise", "title": "Monsters, Inc.", "rank": 1, "info": "1, 3, 2, 4, 12"}
+{"q": 141, "method": "qwen_rewrite", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": "Two monstrous entities, which feed on the fear of children, accidentally allow a young human girl entry into their realm, unaware of her presence."}
+{"q": 141, "method": "qwen_guess", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": "Monsters Inc."}
+{"q": 141, "method": "qwen_rag_anchored", "type": "no_names", "title": "Monsters, Inc.", "rank": 2, "info": "4, 1, 3, 12, 2"}
+{"q": 142, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": 1, "info": "Two monstrous entities, which feed on the fear of children, accidentally allow a young human boy entry into their realm, leading to a series of unexpected encounters and adventures."}
+{"q": 142, "method": "qwen_guess", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": null, "info": "Monster House"}
+{"q": 142, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": 2, "info": "4, 1, 2, 1, 1"}
+{"q": 143, "method": "qwen_rewrite", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": "In this animated movie, a big blue furry monster named Dibbles, a one-eyed green monster named Glimmer, and a vast room filled with countless closet doors are the main characters. They navigate through various adventures and challenges in an unspecified fantastical setting."}
+{"q": 143, "method": "qwen_guess", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": "Monster House"}
+{"q": 143, "method": "qwen_rag_anchored", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": "2, 1, 6, 12, 15"}
+{"q": 144, "method": "qwen_rewrite", "type": "precise", "title": "Inside Out", "rank": 1, "info": "Joy and Sadness become disoriented in Riley's mind as she adjusts to her new life in San Francisco, navigating the complexities of her emotions and memories."}
+{"q": 144, "method": "qwen_guess", "type": "precise", "title": "Inside Out", "rank": 1, "info": "Inside Out"}
+{"q": 144, "method": "qwen_rag_anchored", "type": "precise", "title": "Inside Out", "rank": 1, "info": "1, 2"}
+{"q": 145, "method": "qwen_rewrite", "type": "no_names", "title": "Inside Out", "rank": 7, "info": "A girl experiences a journey of emotions within her mind as her family relocates to a new city, encountering various challenges and changes in her daily life."}
+{"q": 145, "method": "qwen_guess", "type": "no_names", "title": "Inside Out", "rank": 1, "info": "Inside Out"}
+{"q": 145, "method": "qwen_rag_anchored", "type": "no_names", "title": "Inside Out", "rank": null, "info": "1, 10, 2, 4, 9"}
+{"q": 146, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Inside Out", "rank": 11, "info": "A girl experiences emotional turmoil as her parents' divorce unfolds, with her inner world serving as the setting for her journey of coping with the family's separation."}
+{"q": 146, "method": "qwen_guess", "type": "wrong_detail", "title": "Inside Out", "rank": null, "info": "Girl, Interrupted"}
+{"q": 146, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Inside Out", "rank": null, "info": "1, 4, 10, 2, 5"}
+{"q": 147, "method": "qwen_rewrite", "type": "vibe", "title": "Inside Out", "rank": null, "info": "Animated movie featuring colorful, quirky characters at a control desk inside a person's head, where they encounter an imaginative candy-friend who helps navigate the surreal landscape of the protagonist's imagination."}
+{"q": 147, "method": "qwen_guess", "type": "vibe", "title": "Inside Out", "rank": 1, "info": "Inside Out"}
+{"q": 147, "method": "qwen_rag_anchored", "type": "vibe", "title": "Inside Out", "rank": null, "info": "10, 9, 4, 1, 8"}
+{"q": 148, "method": "qwen_rewrite", "type": "precise", "title": "Mad Max: Fury Road", "rank": 2, "info": "Max and Furiosa escape across the desert with Immortan Joe's wives in a modified war vehicle, fleeing from his oppressive regime."}
+{"q": 148, "method": "qwen_guess", "type": "precise", "title": "Mad Max: Fury Road", "rank": 1, "info": "Mad Max: Fury Road"}
+{"q": 148, "method": "qwen_rag_anchored", "type": "precise", "title": "Mad Max: Fury Road", "rank": 2, "info": "1, 2, 12, 15, 14"}
+{"q": 149, "method": "qwen_rewrite", "type": "no_names", "title": "Mad Max: Fury Road", "rank": null, "info": "In a post-apocalyptic desert setting, a drifter and a female warrior escape from a tyrant in an armored truck, which also carries the tyrant's captive wives."}
+{"q": 149, "method": "qwen_guess", "type": "no_names", "title": "Mad Max: Fury Road", "rank": 1, "info": "Mad Max: Fury Road"}
+{"q": 149, "method": "qwen_rag_anchored", "type": "no_names", "title": "Mad Max: Fury Road", "rank": null, "info": "4, 1, 5, 10, 2"}
+{"q": 150, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": null, "info": "In a post-apocalyptic desert setting, a drifter and a female warrior escape on a train from a tyrant who has captured his captive wives."}
+{"q": 150, "method": "qwen_guess", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": 1, "info": "Mad Max: Fury Road"}
+{"q": 150, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": null, "info": "1, 4, 3, 2, 5"}
+{"q": 151, "method": "qwen_rewrite", "type": "vibe", "title": "Mad Max: Fury Road", "rank": null, "info": "In a remote desert setting, a reckless car chase ensues as a lone individual, identified as a guitarist, performs with a flaming guitar on top of a speeding truck, creating a chaotic and dangerous scene."}
+{"q": 151, "method": "qwen_guess", "type": "vibe", "title": "Mad Max: Fury Road", "rank": 1, "info": "Mad Max: Fury Road"}
+{"q": 151, "method": "qwen_rag_anchored", "type": "vibe", "title": "Mad Max: Fury Road", "rank": null, "info": "3, 1, 5, 6, 2"}
+{"q": 152, "method": "qwen_rewrite", "type": "precise", "title": "The Martian", "rank": 2, "info": "Mark Watney, an astronaut, is left behind on Mars after being mistakenly declared dead during a mission. He must use his knowledge and resources to survive, including growing potatoes to sustain himself."}
+{"q": 152, "method": "qwen_guess", "type": "precise", "title": "The Martian", "rank": 1, "info": "The Martian"}
+{"q": 152, "method": "qwen_rag_anchored", "type": "precise", "title": "The Martian", "rank": 2, "info": "1, 2, 1, 5, 8"}
+{"q": 153, "method": "qwen_rewrite", "type": "no_names", "title": "The Martian", "rank": null, "info": "An astronaut, mistakenly left behind on an alien planet, must survive by growing food and waiting for rescue, facing the harsh conditions and challenges of a new environment alone."}
+{"q": 153, "method": "qwen_guess", "type": "no_names", "title": "The Martian", "rank": 1, "info": "The Martian"}
+{"q": 153, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Martian", "rank": null, "info": "4, 5, 1, 3, 2"}
+{"q": 154, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": "An astronaut, mistakenly left behind on the Moon, grows potatoes to survive the harsh conditions and isolation."}
+{"q": 154, "method": "qwen_guess", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": "Moon"}
+{"q": 154, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": "4, 5, 1, 3, 2"}
+{"q": 155, "method": "qwen_rewrite", "type": "vibe", "title": "The Martian", "rank": null, "info": "This funny survival movie follows a lone protagonist who utilizes science to solve various challenges, while also expressing intense dislike for disco music."}
+{"q": 155, "method": "qwen_guess", "type": "vibe", "title": "The Martian", "rank": null, "info": "Project Albatross"}
+{"q": 155, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Martian", "rank": null, "info": "4, 10, 3, 1, 5"}
+{"q": 156, "method": "qwen_rewrite", "type": "precise", "title": "Zootopia", "rank": 1, "info": "Judy Hopps, the first bunny police officer, teams up with Nick Wilde, a con artist fox, to solve a series of mysterious disappearances in the zootopia city."}
+{"q": 156, "method": "qwen_guess", "type": "precise", "title": "Zootopia", "rank": null, "info": "Zoobilee Zone"}
+{"q": 156, "method": "qwen_rag_anchored", "type": "precise", "title": "Zootopia", "rank": 2, "info": "4, 1, 2, 3, 12"}
+{"q": 157, "method": "qwen_rewrite", "type": "no_names", "title": "Zootopia", "rank": 2, "info": "In a city populated by various animal residents, a clever rabbit assumes the role of the first bunny cop, teaming up with a cunning fox to solve cases involving missing animals."}
+{"q": 157, "method": "qwen_guess", "type": "no_names", "title": "Zootopia", "rank": null, "info": "Bolt"}
+{"q": 157, "method": "qwen_rag_anchored", "type": "no_names", "title": "Zootopia", "rank": 1, "info": "2, 1, 3, 12, 10"}
+{"q": 158, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Zootopia", "rank": 1, "info": "In a city populated by various animal residents, a rabbit is introduced as the city's first bunny firefighter. Alongside a sly fox known for his cunning, the rabbit and fox team up to solve cases involving missing animals, showcasing their unique partnership and resourcefulness."}
+{"q": 158, "method": "qwen_guess", "type": "wrong_detail", "title": "Zootopia", "rank": null, "info": "Hopless"}
+{"q": 158, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Zootopia", "rank": 2, "info": "4, 2, 1, 3, 6"}
+{"q": 159, "method": "qwen_rewrite", "type": "vibe", "title": "Zootopia", "rank": null, "info": "In an animated world where various animals live, a sloth named Slowpoke works at the Department of Motor Vehicles, moving at a snail's pace, causing frustration among the other animals who have urgent matters to attend to."}
+{"q": 159, "method": "qwen_guess", "type": "vibe", "title": "Zootopia", "rank": null, "info": "Sausage Party"}
+{"q": 159, "method": "qwen_rag_anchored", "type": "vibe", "title": "Zootopia", "rank": null, "info": "4, 1, 8, 10, 2"}
+{"q": 160, "method": "qwen_rewrite", "type": "precise", "title": "Spirited Away", "rank": 1, "info": "Chihiro and her parents are transformed into pigs and work in Yubaba's bathhouse, where she meets Haku, a spirit who helps her navigate the supernatural world."}
+{"q": 160, "method": "qwen_guess", "type": "precise", "title": "Spirited Away", "rank": 1, "info": "Spirited Away"}
+{"q": 160, "method": "qwen_rag_anchored", "type": "precise", "title": "Spirited Away", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 161, "method": "qwen_rewrite", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": "A young girl stumbles upon a mysterious spirit world where her parents transform into pigs. She works in a bathhouse for spirits to help them, hoping to save her family."}
+{"q": 161, "method": "qwen_guess", "type": "no_names", "title": "Spirited Away", "rank": null, "info": "Pigs in Paradise"}
+{"q": 161, "method": "qwen_rag_anchored", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": "1, 2, 1, 1, 9"}
+{"q": 162, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Spirited Away", "rank": 1, "info": "A young girl stumbles upon a mysterious spirit world where her parents transform into frogs. She works in a bathhouse for spirits, using her empathy to help them, ultimately finding a way to save them."}
+{"q": 162, "method": "qwen_guess", "type": "wrong_detail", "title": "Spirited Away", "rank": null, "info": "Ghost World"}
+{"q": 162, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Spirited Away", "rank": 1, "info": "1, 3, 4, 7, 5"}
+{"q": 163, "method": "qwen_rewrite", "type": "vibe", "title": "Spirited Away", "rank": null, "info": "The movie features a faceless masked spirit and takes place in a futuristic city. A train inexplicably runs over water, causing chaos and leading to a confrontation with the masked spirit, whose true identity remains unknown."}
+{"q": 163, "method": "qwen_guess", "type": "vibe", "title": "Spirited Away", "rank": null, "info": "Your Name"}
+{"q": 163, "method": "qwen_rag_anchored", "type": "vibe", "title": "Spirited Away", "rank": null, "info": "1, 9, 10, 2, 11"}
+{"q": 164, "method": "qwen_rewrite", "type": "precise", "title": "3 Idiots", "rank": 1, "info": "Farhan and Raju search for their friend Rancho, who they last saw at the Imperial College of Engineering, as they try to locate him before a crucial reunion planned by Rancho's family."}
+{"q": 164, "method": "qwen_guess", "type": "precise", "title": "3 Idiots", "rank": null, "info": "Chennai Express"}
+{"q": 164, "method": "qwen_rag_anchored", "type": "precise", "title": "3 Idiots", "rank": 1, "info": "1, 3, 4, 10, 2"}
+{"q": 165, "method": "qwen_rewrite", "type": "no_names", "title": "3 Idiots", "rank": 3, "info": "Two friends embark on a search for a former college buddy who had challenged the strict director of their engineering college, leading them on an unexpected journey through the campus and its hidden corners."}
+{"q": 165, "method": "qwen_guess", "type": "no_names", "title": "3 Idiots", "rank": null, "info": "The Faculty"}
+{"q": 165, "method": "qwen_rag_anchored", "type": "no_names", "title": "3 Idiots", "rank": 2, "info": "1, 2"}
+{"q": 166, "method": "qwen_rewrite", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": "Two friends embark on a search for a former college buddy who had challenged the strict director of their medical college, leading them on an unexpected journey through their old campus."}
+{"q": 166, "method": "qwen_guess", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": "The Faculty"}
+{"q": 166, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": "3, 1, 7, 4, 5"}
+{"q": 167, "method": "qwen_rewrite", "type": "vibe", "title": "3 Idiots", "rank": null, "info": "This Indian comedy follows the lives of engineering students and a laid-back friend who always says \"all is well,\" navigating their daily challenges and romantic entanglements in a bustling city setting."}
+{"q": 167, "method": "qwen_guess", "type": "vibe", "title": "3 Idiots", "rank": null, "info": "Enthiran"}
+{"q": 167, "method": "qwen_rag_anchored", "type": "vibe", "title": "3 Idiots", "rank": null, "info": "2, 3, 1, 9, 5"}
+{"q": 168, "method": "qwen_rewrite", "type": "precise", "title": "Train to Busan", "rank": 1, "info": "Seok-woo and his daughter Su-an board a train to Busan as a zombie outbreak spreads across the city, forcing them to navigate through a dangerous and deserted landscape."}
+{"q": 168, "method": "qwen_guess", "type": "precise", "title": "Train to Busan", "rank": 1, "info": "Train to Busan"}
+{"q": 168, "method": "qwen_rag_anchored", "type": "precise", "title": "Train to Busan", "rank": 2, "info": "4, 1, 2, 10, 5"}
+{"q": 169, "method": "qwen_rewrite", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": "A workaholic father and his young daughter are stranded on a high-speed train in Korea during a zombie outbreak, forcing them to rely on each other for survival in a terrifying and tense situation."}
+{"q": 169, "method": "qwen_guess", "type": "no_names", "title": "Train to Busan", "rank": null, "info": "Train to Hell"}
+{"q": 169, "method": "qwen_rag_anchored", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": "1, 10, 2, 4, 3"}
+{"q": 170, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Train to Busan", "rank": 1, "info": "A workaholic father and his young daughter are stranded on a cruise ship in Korea during a zombie outbreak, where they must navigate the dangerous situation together."}
+{"q": 170, "method": "qwen_guess", "type": "wrong_detail", "title": "Train to Busan", "rank": null, "info": "The Last Ship"}
+{"q": 170, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Train to Busan", "rank": 1, "info": "2, 1, 3, 4, 12"}
+{"q": 171, "method": "qwen_rewrite", "type": "vibe", "title": "Train to Busan", "rank": 1, "info": "In this Korean horror film, a group of passengers on a train encounter an outbreak of fast-moving zombies that pile upon each other, creating increasingly larger and more dangerous obstacles in their path."}
+{"q": 171, "method": "qwen_guess", "type": "vibe", "title": "Train to Busan", "rank": 1, "info": "Train to Busan"}
+{"q": 171, "method": "qwen_rag_anchored", "type": "vibe", "title": "Train to Busan", "rank": 2, "info": "8, 9, 2, 1, 4"}
+{"q": 172, "method": "qwen_rewrite", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": "Po, a panda, is selected as the Dragon Warrior and undergoes rigorous training with Shifu to confront the formidable Tai Lung."}
+{"q": 172, "method": "qwen_guess", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": "Kung Fu Panda"}
+{"q": 172, "method": "qwen_rag_anchored", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": "1, 2, 3, 12, 15"}
+{"q": 173, "method": "qwen_rewrite", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": "A clumsy panda, who works at his father's noodle shop, is unexpectedly chosen to become a legendary kung fu warrior, embarking on a journey to master his skills and save his village from a villain."}
+{"q": 173, "method": "qwen_guess", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": "Kung Fu Panda"}
+{"q": 173, "method": "qwen_rag_anchored", "type": "no_names", "title": "Kung Fu Panda", "rank": 2, "info": "4, 1, 2, 12, 3"}
+{"q": 174, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": "A clumsy panda, who works at his father's noodle shop, is unexpectedly chosen to become a legendary samurai warrior in a series of adventures."}
+{"q": 174, "method": "qwen_guess", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": "Kung Fu Panda"}
+{"q": 174, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": "1, 3, 2, 4, 12"}
+{"q": 175, "method": "qwen_rewrite", "type": "vibe", "title": "Kung Fu Panda", "rank": 2, "info": "This animated martial arts movie follows a chubby hero who embarks on a quest to save the world, encountering a peculiar noodle soup that holds the key to unlocking his full potential. Alongside his loyal friends, he navigates through various challenges, ultimately facing off against a formidable villain."}
+{"q": 175, "method": "qwen_guess", "type": "vibe", "title": "Kung Fu Panda", "rank": null, "info": "Kung Pow!: Enter the Fist"}
+{"q": 175, "method": "qwen_rag_anchored", "type": "vibe", "title": "Kung Fu Panda", "rank": 1, "info": "2, 1, 3, 7, 10"}
+{"q": 176, "method": "qwen_rewrite", "type": "precise", "title": "Die Hard", "rank": 1, "info": "John McClane, a decorated NYPD police officer, faces off against Hans Gruber's terrorist group in Nakatomi Plaza on the evening of Christmas Eve."}
+{"q": 176, "method": "qwen_guess", "type": "precise", "title": "Die Hard", "rank": 1, "info": "Die Hard"}
+{"q": 176, "method": "qwen_rag_anchored", "type": "precise", "title": "Die Hard", "rank": 1, "info": "1, 3, 12, 2, 4"}
+{"q": 177, "method": "qwen_rewrite", "type": "no_names", "title": "Die Hard", "rank": 10, "info": "An off-duty New York police officer, unaware of his NYPD badge, finds himself in a desperate fight against terrorists who have taken over a Los Angeles skyscraper during a Christmas party."}
+{"q": 177, "method": "qwen_guess", "type": "no_names", "title": "Die Hard", "rank": null, "info": "Urban Legends"}
+{"q": 177, "method": "qwen_rag_anchored", "type": "no_names", "title": "Die Hard", "rank": 2, "info": "7, 9, 1, 4, 5"}
+{"q": 178, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Die Hard", "rank": null, "info": "An off-duty New York police officer must confront terrorists who seize control of a Los Angeles airport during a Christmas party, combining his law enforcement skills with quick thinking to save the day."}
+{"q": 178, "method": "qwen_guess", "type": "wrong_detail", "title": "Die Hard", "rank": null, "info": "Safe\u533a\u533a"}
+{"q": 178, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Die Hard", "rank": 2, "info": "4, 5, 1, 7, 3"}
+{"q": 179, "method": "qwen_rewrite", "type": "vibe", "title": "Die Hard", "rank": null, "info": "In this action movie, a barefoot cop navigates through air vents to evade villains, leaping between vents with agility and determination, dodging obstacles and narrowly escaping dangerous situations."}
+{"q": 179, "method": "qwen_guess", "type": "vibe", "title": "Die Hard", "rank": null, "info": "Saw"}
+{"q": 179, "method": "qwen_rag_anchored", "type": "vibe", "title": "Die Hard", "rank": null, "info": "3, 1, 4, 2, 5"}
+{"q": 180, "method": "qwen_rewrite", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": "Dr. Venkman, Dr. Stantz, and Dr. Spengler establish a ghost-catching business in New York, facing their most formidable challenge yet against the powerful entity Gozer."}
+{"q": 180, "method": "qwen_guess", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": "Ghostbusters"}
+{"q": 180, "method": "qwen_rag_anchored", "type": "precise", "title": "Ghostbusters", "rank": 2, "info": "4, 1, 3, 2, 5"}
+{"q": 181, "method": "qwen_rewrite", "type": "no_names", "title": "Ghostbusters", "rank": 3, "info": "Three former parapsychology professors, now out of work, start a ghost-catching business in New York. They uncover a centuries-old god tied to the city's dark history, leading to a series of supernatural battles."}
+{"q": 181, "method": "qwen_guess", "type": "no_names", "title": "Ghostbusters", "rank": null, "info": "Paranorman"}
+{"q": 181, "method": "qwen_rag_anchored", "type": "no_names", "title": "Ghostbusters", "rank": null, "info": "1, 2, 12, 11, 10"}
+{"q": 182, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Ghostbusters", "rank": 1, "info": "Three former parapsychology professors, now unemployed, establish a ghost-catching business in London. They uncover a centuries-old battle against an ancient deity, engaging in supernatural conflicts to protect the city."}
+{"q": 182, "method": "qwen_guess", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": "Paranorman"}
+{"q": 182, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": "4, 1, 7, 3, 5"}
+{"q": 183, "method": "qwen_rewrite", "type": "vibe", "title": "Ghostbusters", "rank": 1, "info": "A 1980s comedy film features a giant marshmallow man, whose lumpy body and sugary substance make him a misfit in the bustling city streets, wreaking havoc and causing chaos as he stomps through the urban landscape."}
+{"q": 183, "method": "qwen_guess", "type": "vibe", "title": "Ghostbusters", "rank": null, "info": "Madagascar"}
+{"q": 183, "method": "qwen_rag_anchored", "type": "vibe", "title": "Ghostbusters", "rank": 2, "info": "8, 1, 3, 4, 10"}
+{"q": 184, "method": "qwen_rewrite", "type": "precise", "title": "The Terminator", "rank": 1, "info": "In the year 1984, a cyborg is dispatched to eliminate Sarah Connor, the future leader of the resistance against the machines. Simultaneously, Kyle Reese is sent back in time to protect Sarah, unaware of his own crucial role in the impending war between humans and machines."}
+{"q": 184, "method": "qwen_guess", "type": "precise", "title": "The Terminator", "rank": null, "info": "Terminator 2: Judgment Day"}
+{"q": 184, "method": "qwen_rag_anchored", "type": "precise", "title": "The Terminator", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 185, "method": "qwen_rewrite", "type": "no_names", "title": "The Terminator", "rank": 1, "info": "A futuristic robot, sent back in time from a dystopian future, seeks to eliminate a pregnant woman whose unborn child is prophesied to unite humanity against the machines."}
+{"q": 185, "method": "qwen_guess", "type": "no_names", "title": "The Terminator", "rank": null, "info": "I, Robot"}
+{"q": 185, "method": "qwen_rag_anchored", "type": "no_names", "title": "The Terminator", "rank": 1, "info": "2, 7, 1, 3, 12"}
+{"q": 186, "method": "qwen_rewrite", "type": "wrong_detail", "title": "The Terminator", "rank": 2, "info": "A future robot, designed as a killer, is sent back in time to eliminate a young boy who is prophesied to become a key figure in humanity's resistance against the machines."}
+{"q": 186, "method": "qwen_guess", "type": "wrong_detail", "title": "The Terminator", "rank": null, "info": "I, Robot"}
+{"q": 186, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "The Terminator", "rank": null, "info": "3, 1, 7, 4, 5"}
+{"q": 187, "method": "qwen_rewrite", "type": "vibe", "title": "The Terminator", "rank": null, "info": "In this action movie, a robot with a metal skull and a single red eye serves as the main antagonist. Set in a dystopian future where advanced robotics and artificial intelligence pose a threat to humanity, the robot, known as \"I'll be back,\" seeks to take over the world, its mechanical visage and sinister presence serving as a chilling backdrop to the film's intense action sequences."}
+{"q": 187, "method": "qwen_guess", "type": "vibe", "title": "The Terminator", "rank": null, "info": "Terminator 2: Judgment Day"}
+{"q": 187, "method": "qwen_rag_anchored", "type": "vibe", "title": "The Terminator", "rank": null, "info": "4, 10, 3, 2, 1"}
+{"q": 188, "method": "qwen_rewrite", "type": "precise", "title": "Big Hero 6", "rank": 1, "info": "Hiro Hamada and the character Baymax, a friendly robot, team up to fight villains in the futuristic city of San Fransokyo."}
+{"q": 188, "method": "qwen_guess", "type": "precise", "title": "Big Hero 6", "rank": null, "info": "Baymax"}
+{"q": 188, "method": "qwen_rag_anchored", "type": "precise", "title": "Big Hero 6", "rank": 2, "info": "4, 1, 2, 14, 15"}
+{"q": 189, "method": "qwen_rewrite", "type": "no_names", "title": "Big Hero 6", "rank": 1, "info": "A teenage robotics prodigy and his deceased brother's inflatable healthcare robot team up to form a superhero team, combining their unique skills to protect the city."}
+{"q": 189, "method": "qwen_guess", "type": "no_names", "title": "Big Hero 6", "rank": null, "info": "Robots, Inc."}
+{"q": 189, "method": "qwen_rag_anchored", "type": "no_names", "title": "Big Hero 6", "rank": 2, "info": "4, 1, 7, 3, 2"}
+{"q": 190, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Big Hero 6", "rank": 1, "info": "A teenage robotics prodigy teams up with his late sister's inflatable healthcare robot, transforming them into a superhero duo to combat various challenges and protect the public."}
+{"q": 190, "method": "qwen_guess", "type": "wrong_detail", "title": "Big Hero 6", "rank": null, "info": "Robots, Inc."}
+{"q": 190, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Big Hero 6", "rank": 2, "info": "4, 1, 10, 2, 8"}
+{"q": 191, "method": "qwen_rewrite", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": "In an animated world, a big, white, puffy robot named Carebot asks the audience if they are satisfied with their care. Set in a future where robots assist humans, Carebot's simple yet poignant question drives the narrative as it navigates through various human emotions and experiences."}
+{"q": 191, "method": "qwen_guess", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": "Robots"}
+{"q": 191, "method": "qwen_rag_anchored", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": "3, 1, 5, 2, 4"}
+{"q": 192, "method": "qwen_rewrite", "type": "precise", "title": "Taken", "rank": 1, "info": "Former CIA operative Bryan Mills pursues the criminal syndicates responsible for abducting his daughter Kim in the bustling city of Paris."}
+{"q": 192, "method": "qwen_guess", "type": "precise", "title": "Taken", "rank": 1, "info": "Taken"}
+{"q": 192, "method": "qwen_rag_anchored", "type": "precise", "title": "Taken", "rank": 1, "info": "1, 12, 3, 4, 6"}
+{"q": 193, "method": "qwen_rewrite", "type": "no_names", "title": "Taken", "rank": 7, "info": "A retired spy travels to Paris to rescue his kidnapped teenage daughter from human traffickers."}
+{"q": 193, "method": "qwen_guess", "type": "no_names", "title": "Taken", "rank": null, "info": "The Taking of Pelham 123"}
+{"q": 193, "method": "qwen_rag_anchored", "type": "no_names", "title": "Taken", "rank": 1, "info": "9, 9, 9, 9, 1"}
+{"q": 194, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Taken", "rank": null, "info": "A retired spy travels to Rome to rescue his kidnapped teenage daughter from human traffickers."}
+{"q": 194, "method": "qwen_guess", "type": "wrong_detail", "title": "Taken", "rank": 1, "info": "Taken"}
+{"q": 194, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Taken", "rank": null, "info": "2, 8, 10, 1, 9"}
+{"q": 195, "method": "qwen_rewrite", "type": "vibe", "title": "Taken", "rank": null, "info": "In this action movie, a father is on the phone, informing his daughter that he possesses unique skills that are crucial for a dangerous situation. The setting is a bustling city where the father must navigate through various challenges to reach his daughter in time."}
+{"q": 195, "method": "qwen_guess", "type": "vibe", "title": "Taken", "rank": null, "info": "Die Hard"}
+{"q": 195, "method": "qwen_rag_anchored", "type": "vibe", "title": "Taken", "rank": null, "info": "3, 1, 2, 17, 15"}
+{"q": 196, "method": "qwen_rewrite", "type": "precise", "title": "Edward Scissorhands", "rank": 1, "info": "Peg Boggs brings home Edward, an artificial man with mechanical hands, to her suburban home, where he becomes the family's newest member and navigates the challenges of living with a unique prosthetic."}
+{"q": 196, "method": "qwen_guess", "type": "precise", "title": "Edward Scissorhands", "rank": null, "info": "The Stepford Wives"}
+{"q": 196, "method": "qwen_rag_anchored", "type": "precise", "title": "Edward Scissorhands", "rank": 2, "info": "4, 1, 2, 12, 10"}
+{"q": 197, "method": "qwen_rewrite", "type": "no_names", "title": "Edward Scissorhands", "rank": 5, "info": "A gentle artificial man, designed with scissors as his hands, is adopted by a suburban family and develops a romantic interest in their daughter."}
+{"q": 197, "method": "qwen_guess", "type": "no_names", "title": "Edward Scissorhands", "rank": null, "info": "Child of the Fog"}
+{"q": 197, "method": "qwen_rag_anchored", "type": "no_names", "title": "Edward Scissorhands", "rank": 2, "info": "4, 1, 12, 10, 2"}
+{"q": 198, "method": "qwen_rewrite", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": null, "info": "A gentle artificial man, designed with knives as his hands, is adopted by a suburban family. He develops a close bond with their daughter, navigating the complexities of human relationships."}
+{"q": 198, "method": "qwen_guess", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": null, "info": "The Parenting Party"}
+{"q": 198, "method": "qwen_rag_anchored", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": 2, "info": "3, 10, 4, 1, 7"}
+{"q": 199, "method": "qwen_rewrite", "type": "vibe", "title": "Edward Scissorhands", "rank": 2, "info": "In this gothic fairy tale, a pale man meticulously shapes hedges into intricate designs and conjures snow from ice sculptures, creating a surreal and eerie setting that blurs the line between reality and fantasy."}
+{"q": 199, "method": "qwen_guess", "type": "vibe", "title": "Edward Scissorhands", "rank": null, "info": "The Thing"}
+{"q": 199, "method": "qwen_rag_anchored", "type": "vibe", "title": "Edward Scissorhands", "rank": 2, "info": "4, 1, 2, 12, 7"}
+{"q": 0, "method": "qwen_rag", "type": "precise", "title": "Titanic", "rank": 1, "info": "1, 2, 6"}
+{"q": 1, "method": "qwen_rag", "type": "no_names", "title": "Titanic", "rank": null, "info": "2, 4, 5, 1, 3"}
+{"q": 2, "method": "qwen_rag", "type": "wrong_detail", "title": "Titanic", "rank": null, "info": "4, 1, 7, 8, 10"}
+{"q": 3, "method": "qwen_rag", "type": "vibe", "title": "Titanic", "rank": null, "info": "2, 6"}
+{"q": 4, "method": "qwen_rag", "type": "precise", "title": "Jurassic Park", "rank": 1, "info": "2, 1, 3, 4, 9"}
+{"q": 5, "method": "qwen_rag", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": "1, 3, 2, 5, 4"}
+{"q": 6, "method": "qwen_rag", "type": "wrong_detail", "title": "Jurassic Park", "rank": 2, "info": "4, 1, 7, 9, 10"}
+{"q": 7, "method": "qwen_rag", "type": "vibe", "title": "Jurassic Park", "rank": 4, "info": "1, 4, 2, 3, 9"}
+{"q": 8, "method": "qwen_rag", "type": "precise", "title": "The Matrix", "rank": 2, "info": "2, 1, 4, 3, 5"}
+{"q": 9, "method": "qwen_rag", "type": "no_names", "title": "The Matrix", "rank": 1, "info": "1, 2, 3, 6, 7"}
+{"q": 10, "method": "qwen_rag", "type": "wrong_detail", "title": "The Matrix", "rank": 3, "info": "2,1,3,4,5"}
+{"q": 11, "method": "qwen_rag", "type": "vibe", "title": "The Matrix", "rank": null, "info": "4, 1, 3, 5, 9"}
+{"q": 12, "method": "qwen_rag", "type": "precise", "title": "Toy Story", "rank": 1, "info": "1, 2, 3, 10"}
+{"q": 13, "method": "qwen_rag", "type": "no_names", "title": "Toy Story", "rank": 1, "info": "1, 4, 2, 7, 9"}
+{"q": 14, "method": "qwen_rag", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": "1, 5, 6, 8, 9"}
+{"q": 15, "method": "qwen_rag", "type": "vibe", "title": "Toy Story", "rank": null, "info": "4, 9"}
+{"q": 16, "method": "qwen_rag", "type": "precise", "title": "The Lion King", "rank": 1, "info": "1, 2"}
+{"q": 17, "method": "qwen_rag", "type": "no_names", "title": "The Lion King", "rank": null, "info": "1, 2, 6, 9, 10"}
+{"q": 18, "method": "qwen_rag", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": "8, 10, 6, 7, 9"}
+{"q": 19, "method": "qwen_rag", "type": "vibe", "title": "The Lion King", "rank": 1, "info": "1, 3, 9, 10, 7"}
+{"q": 20, "method": "qwen_rag", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": "1, 2, 3"}
+{"q": 21, "method": "qwen_rag", "type": "no_names", "title": "Finding Nemo", "rank": 1, "info": "3, 4, 1, 9, 10"}
+{"q": 22, "method": "qwen_rag", "type": "wrong_detail", "title": "Finding Nemo", "rank": 2, "info": "7, 2, 3, 10, 9"}
+{"q": 23, "method": "qwen_rag", "type": "vibe", "title": "Finding Nemo", "rank": 2, "info": "2, 4, 10, 3, 9"}
+{"q": 24, "method": "qwen_rag", "type": "precise", "title": "Jaws", "rank": 1, "info": "1, 2, 9, 10, 3"}
+{"q": 25, "method": "qwen_rag", "type": "no_names", "title": "Jaws", "rank": 1, "info": "1, 2, 10, 9, 3"}
+{"q": 26, "method": "qwen_rag", "type": "wrong_detail", "title": "Jaws", "rank": 1, "info": "2, 1, 3, 5, 6"}
+{"q": 27, "method": "qwen_rag", "type": "vibe", "title": "Jaws", "rank": null, "info": "5, 9"}
+{"q": 28, "method": "qwen_rag", "type": "precise", "title": "Back to the Future", "rank": 2, "info": "1, 3, 2"}
+{"q": 29, "method": "qwen_rag", "type": "no_names", "title": "Back to the Future", "rank": 1, "info": "5, 10"}
+{"q": 30, "method": "qwen_rag", "type": "wrong_detail", "title": "Back to the Future", "rank": null, "info": "3, 1, 6, 7, 2"}
+{"q": 31, "method": "qwen_rag", "type": "vibe", "title": "Back to the Future", "rank": null, "info": "1, 8"}
+{"q": 32, "method": "qwen_rag", "type": "precise", "title": "Groundhog Day", "rank": 1, "info": "1, 4"}
+{"q": 33, "method": "qwen_rag", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": "1, 4"}
+{"q": 34, "method": "qwen_rag", "type": "wrong_detail", "title": "Groundhog Day", "rank": null, "info": "8, 10"}
+{"q": 35, "method": "qwen_rag", "type": "vibe", "title": "Groundhog Day", "rank": null, "info": "3, 9"}
+{"q": 36, "method": "qwen_rag", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": "1, 10"}
+{"q": 37, "method": "qwen_rag", "type": "no_names", "title": "The Shawshank Redemption", "rank": null, "info": "2, 3, 10, 1, 4"}
+{"q": 38, "method": "qwen_rag", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": null, "info": "10, 8, 7, 9, 1"}
+{"q": 39, "method": "qwen_rag", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": "4, 8"}
+{"q": 40, "method": "qwen_rag", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": "1, 10, 4, 2, 3"}
+{"q": 41, "method": "qwen_rag", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": "1, 3, 4, 8, 9"}
+{"q": 42, "method": "qwen_rag", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": "1, 7, 9, 4, 5"}
+{"q": 43, "method": "qwen_rag", "type": "vibe", "title": "Forrest Gump", "rank": 1, "info": "7, 5, 1, 6, 3"}
+{"q": 44, "method": "qwen_rag", "type": "precise", "title": "Inception", "rank": 1, "info": "1, 4, 6, 9, 10"}
+{"q": 45, "method": "qwen_rag", "type": "no_names", "title": "Inception", "rank": 1, "info": "4, 1, 9, 10, 2"}
+{"q": 46, "method": "qwen_rag", "type": "wrong_detail", "title": "Inception", "rank": null, "info": "3, 1, 5, 10, 2"}
+{"q": 47, "method": "qwen_rag", "type": "vibe", "title": "Inception", "rank": null, "info": "1"}
+{"q": 48, "method": "qwen_rag", "type": "precise", "title": "Avatar", "rank": 1, "info": "1"}
+{"q": 49, "method": "qwen_rag", "type": "no_names", "title": "Avatar", "rank": null, "info": "1"}
+{"q": 50, "method": "qwen_rag", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": "2, 1"}
+{"q": 51, "method": "qwen_rag", "type": "vibe", "title": "Avatar", "rank": null, "info": "3, 4, 5, 1, 2"}
+{"q": 52, "method": "qwen_rag", "type": "precise", "title": "The Godfather", "rank": 1, "info": "1, 2, 3, 10"}
+{"q": 53, "method": "qwen_rag", "type": "no_names", "title": "The Godfather", "rank": null, "info": "1, 2, 7, 8, 9"}
+{"q": 54, "method": "qwen_rag", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": "2, 3, 4, 7, 5"}
+{"q": 55, "method": "qwen_rag", "type": "vibe", "title": "The Godfather", "rank": null, "info": "2, 9"}
+{"q": 56, "method": "qwen_rag", "type": "precise", "title": "Home Alone", "rank": 1, "info": "1, 2, 10, 9, 3"}
+{"q": 57, "method": "qwen_rag", "type": "no_names", "title": "Home Alone", "rank": 2, "info": "5, 1"}
+{"q": 58, "method": "qwen_rag", "type": "wrong_detail", "title": "Home Alone", "rank": 2, "info": "4, 10"}
+{"q": 59, "method": "qwen_rag", "type": "vibe", "title": "Home Alone", "rank": null, "info": "5, 3"}
+{"q": 60, "method": "qwen_rag", "type": "precise", "title": "Up", "rank": 1, "info": "1, 4"}
+{"q": 61, "method": "qwen_rag", "type": "no_names", "title": "Up", "rank": 1, "info": "2, 6"}
+{"q": 62, "method": "qwen_rag", "type": "wrong_detail", "title": "Up", "rank": 1, "info": "2, 4, 5, 1, 3"}
+{"q": 63, "method": "qwen_rag", "type": "vibe", "title": "Up", "rank": null, "info": "1, 7"}
+{"q": 64, "method": "qwen_rag", "type": "precise", "title": "Frozen", "rank": 1, "info": "1, 2, 3, 4, 5"}
+{"q": 65, "method": "qwen_rag", "type": "no_names", "title": "Frozen", "rank": 1, "info": "1, 4"}
+{"q": 66, "method": "qwen_rag", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": "1, 4"}
+{"q": 67, "method": "qwen_rag", "type": "vibe", "title": "Frozen", "rank": null, "info": "9, 7, 1, 6, 2"}
+{"q": 68, "method": "qwen_rag", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": "1, 3, 2, 4, 9"}
+{"q": 69, "method": "qwen_rag", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": "1, 3, 2"}
+{"q": 70, "method": "qwen_rag", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 1, "info": "2, 4, 1, 3, 9"}
+{"q": 71, "method": "qwen_rag", "type": "vibe", "title": "The Silence of the Lambs", "rank": null, "info": "4, 10"}
+{"q": 72, "method": "qwen_rag", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "1, 2"}
+{"q": 73, "method": "qwen_rag", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "1, 4, 10"}
+{"q": 74, "method": "qwen_rag", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "1, 2, 10"}
+{"q": 75, "method": "qwen_rag", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "1, 9, 10, 7, 5"}
+{"q": 76, "method": "qwen_rag", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "1, 2, 3, 4, 6"}
+{"q": 77, "method": "qwen_rag", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 78, "method": "qwen_rag", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "1, 5, 2"}
+{"q": 79, "method": "qwen_rag", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "8, 10"}
+{"q": 80, "method": "qwen_rag", "type": "precise", "title": "The Wizard of Oz", "rank": 1, "info": "3, 3, 3, 1, 3"}
+{"q": 81, "method": "qwen_rag", "type": "no_names", "title": "The Wizard of Oz", "rank": 1, "info": "3, 3, 3, 3, 3"}
+{"q": 82, "method": "qwen_rag", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 1, "info": "4, 3, 1, 2, 9"}
+{"q": 83, "method": "qwen_rag", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": "1, 3, 4, 5, 6"}
+{"q": 84, "method": "qwen_rag", "type": "precise", "title": "Psycho", "rank": 2, "info": "2, 1, 8, 9, 10"}
+{"q": 85, "method": "qwen_rag", "type": "no_names", "title": "Psycho", "rank": 1, "info": "1, 3, 6, 7, 9"}
+{"q": 86, "method": "qwen_rag", "type": "wrong_detail", "title": "Psycho", "rank": 1, "info": "1, 9"}
+{"q": 87, "method": "qwen_rag", "type": "vibe", "title": "Psycho", "rank": null, "info": "3, 9"}
+{"q": 88, "method": "qwen_rag", "type": "precise", "title": "Ratatouille", "rank": 1, "info": "1, 3, 2, 6, 7"}
+{"q": 89, "method": "qwen_rag", "type": "no_names", "title": "Ratatouille", "rank": 1, "info": "1, 2, 6, 7, 8"}
+{"q": 90, "method": "qwen_rag", "type": "wrong_detail", "title": "Ratatouille", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 91, "method": "qwen_rag", "type": "vibe", "title": "Ratatouille", "rank": null, "info": "1"}
+{"q": 92, "method": "qwen_rag", "type": "precise", "title": "WALL-E", "rank": 1, "info": "1, 1"}
+{"q": 93, "method": "qwen_rag", "type": "no_names", "title": "WALL-E", "rank": 1, "info": "1, 3, 4, 9, 10"}
+{"q": 94, "method": "qwen_rag", "type": "wrong_detail", "title": "WALL-E", "rank": 1, "info": "2, 10, 3, 9, 7"}
+{"q": 95, "method": "qwen_rag", "type": "vibe", "title": "WALL-E", "rank": null, "info": "1, 10"}
+{"q": 96, "method": "qwen_rag", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": "1, 9"}
+{"q": 97, "method": "qwen_rag", "type": "no_names", "title": "The Sixth Sense", "rank": 1, "info": "1, 3"}
+{"q": 98, "method": "qwen_rag", "type": "wrong_detail", "title": "The Sixth Sense", "rank": null, "info": "1"}
+{"q": 99, "method": "qwen_rag", "type": "vibe", "title": "The Sixth Sense", "rank": null, "info": "3, 8"}
+{"q": 100, "method": "qwen_rag", "type": "precise", "title": "Gravity", "rank": 1, "info": "1, 2"}
+{"q": 101, "method": "qwen_rag", "type": "no_names", "title": "Gravity", "rank": 2, "info": "1, 2"}
+{"q": 102, "method": "qwen_rag", "type": "wrong_detail", "title": "Gravity", "rank": 4, "info": "4, 7, 1, 5, 3"}
+{"q": 103, "method": "qwen_rag", "type": "vibe", "title": "Gravity", "rank": null, "info": "1, 6"}
+{"q": 104, "method": "qwen_rag", "type": "precise", "title": "The Truman Show", "rank": 1, "info": "1, 15, 12, 14, 11"}
+{"q": 105, "method": "qwen_rag", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": "1, 1, 1, 9, 10"}
+{"q": 106, "method": "qwen_rag", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": "1, 10"}
+{"q": 107, "method": "qwen_rag", "type": "vibe", "title": "The Truman Show", "rank": null, "info": "4, 1, 3, 2, 5"}
+{"q": 108, "method": "qwen_rag", "type": "precise", "title": "Cast Away", "rank": 1, "info": "1, 8"}
+{"q": 109, "method": "qwen_rag", "type": "no_names", "title": "Cast Away", "rank": 1, "info": "1, 5, 6, 7, 9"}
+{"q": 110, "method": "qwen_rag", "type": "wrong_detail", "title": "Cast Away", "rank": 3, "info": "5, 6, 8, 9, 3"}
+{"q": 111, "method": "qwen_rag", "type": "vibe", "title": "Cast Away", "rank": 1, "info": "1"}
+{"q": 112, "method": "qwen_rag", "type": "precise", "title": "Interstellar", "rank": null, "info": "1, 6"}
+{"q": 113, "method": "qwen_rag", "type": "no_names", "title": "Interstellar", "rank": 1, "info": "1, 2"}
+{"q": 114, "method": "qwen_rag", "type": "wrong_detail", "title": "Interstellar", "rank": 4, "info": "1, 5, 6, 2, 3"}
+{"q": 115, "method": "qwen_rag", "type": "vibe", "title": "Interstellar", "rank": null, "info": "4, 1, 2, 7, 9"}
+{"q": 116, "method": "qwen_rag", "type": "precise", "title": "Shrek", "rank": 1, "info": "1, 2, 4, 3, 1"}
+{"q": 117, "method": "qwen_rag", "type": "no_names", "title": "Shrek", "rank": 1, "info": "1, 3, 2, 4, 6"}
+{"q": 118, "method": "qwen_rag", "type": "wrong_detail", "title": "Shrek", "rank": 1, "info": "1, 2, 3, 4, 5"}
+{"q": 119, "method": "qwen_rag", "type": "vibe", "title": "Shrek", "rank": null, "info": "2, 1, 4, 7, 10"}
+{"q": 120, "method": "qwen_rag", "type": "precise", "title": "The Dark Knight", "rank": 1, "info": "1, 2, 4, 3, 8"}
+{"q": 121, "method": "qwen_rag", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": "1, 4, 6, 8, 9"}
+{"q": 122, "method": "qwen_rag", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": "1, 2, 10"}
+{"q": 123, "method": "qwen_rag", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": "1, 4, 9, 10"}
+{"q": 124, "method": "qwen_rag", "type": "precise", "title": "Mean Girls", "rank": 1, "info": "1, 9"}
+{"q": 125, "method": "qwen_rag", "type": "no_names", "title": "Mean Girls", "rank": 1, "info": "1, 3, 4, 7, 6"}
+{"q": 126, "method": "qwen_rag", "type": "wrong_detail", "title": "Mean Girls", "rank": 1, "info": "2, 1, 3, 4, 9"}
+{"q": 127, "method": "qwen_rag", "type": "vibe", "title": "Mean Girls", "rank": null, "info": "3, 4, 1, 7, 4"}
+{"q": 128, "method": "qwen_rag", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": "1, 2, 3, 10"}
+{"q": 129, "method": "qwen_rag", "type": "no_names", "title": "The Hunger Games", "rank": 1, "info": "1, 9"}
+{"q": 130, "method": "qwen_rag", "type": "wrong_detail", "title": "The Hunger Games", "rank": 1, "info": "2, 10"}
+{"q": 131, "method": "qwen_rag", "type": "vibe", "title": "The Hunger Games", "rank": null, "info": "10, 3"}
+{"q": 132, "method": "qwen_rag", "type": "precise", "title": "Gladiator", "rank": 1, "info": "1, 3, 4, 9, 10"}
+{"q": 133, "method": "qwen_rag", "type": "no_names", "title": "Gladiator", "rank": 1, "info": "1, 5, 6, 7, 9"}
+{"q": 134, "method": "qwen_rag", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": "1, 7, 4, 3, 2"}
+{"q": 135, "method": "qwen_rag", "type": "vibe", "title": "Gladiator", "rank": 1, "info": "1, 2"}
+{"q": 136, "method": "qwen_rag", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "1, 2, 3, 6, 7"}
+{"q": 137, "method": "qwen_rag", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "1, 7, 10, 4, 5"}
+{"q": 138, "method": "qwen_rag", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "3, 1, 7, 2, 4"}
+{"q": 139, "method": "qwen_rag", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 2, "info": "4, 2, 9, 1, 3"}
+{"q": 140, "method": "qwen_rag", "type": "precise", "title": "Monsters, Inc.", "rank": 1, "info": "1, 3"}
+{"q": 141, "method": "qwen_rag", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": "1, 2, 3"}
+{"q": 142, "method": "qwen_rag", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": 1, "info": "1, 2, 3"}
+{"q": 143, "method": "qwen_rag", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": "1, 6"}
+{"q": 144, "method": "qwen_rag", "type": "precise", "title": "Inside Out", "rank": 1, "info": "1"}
+{"q": 145, "method": "qwen_rag", "type": "no_names", "title": "Inside Out", "rank": null, "info": "1"}
+{"q": 146, "method": "qwen_rag", "type": "wrong_detail", "title": "Inside Out", "rank": null, "info": "1, 4, 10, 2, 9"}
+{"q": 147, "method": "qwen_rag", "type": "vibe", "title": "Inside Out", "rank": null, "info": "4, 10"}
+{"q": 148, "method": "qwen_rag", "type": "precise", "title": "Mad Max: Fury Road", "rank": 2, "info": "1, 2"}
+{"q": 149, "method": "qwen_rag", "type": "no_names", "title": "Mad Max: Fury Road", "rank": null, "info": "1, 5, 2, 4, 7"}
+{"q": 150, "method": "qwen_rag", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": null, "info": "1, 4, 10, 2, 3"}
+{"q": 151, "method": "qwen_rag", "type": "vibe", "title": "Mad Max: Fury Road", "rank": null, "info": "3, 5, 6, 1, 2"}
+{"q": 152, "method": "qwen_rag", "type": "precise", "title": "The Martian", "rank": 2, "info": "1, 2"}
+{"q": 153, "method": "qwen_rag", "type": "no_names", "title": "The Martian", "rank": null, "info": "5, 1, 3, 4, 2"}
+{"q": 154, "method": "qwen_rag", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": "4, 5, 1, 3, 9"}
+{"q": 155, "method": "qwen_rag", "type": "vibe", "title": "The Martian", "rank": null, "info": "5, 1, 3, 9, 10"}
+{"q": 156, "method": "qwen_rag", "type": "precise", "title": "Zootopia", "rank": 1, "info": "1, 9"}
+{"q": 157, "method": "qwen_rag", "type": "no_names", "title": "Zootopia", "rank": 1, "info": "2, 1"}
+{"q": 158, "method": "qwen_rag", "type": "wrong_detail", "title": "Zootopia", "rank": 1, "info": "2, 1"}
+{"q": 159, "method": "qwen_rag", "type": "vibe", "title": "Zootopia", "rank": null, "info": "1"}
+{"q": 160, "method": "qwen_rag", "type": "precise", "title": "Spirited Away", "rank": 1, "info": "1, 9"}
+{"q": 161, "method": "qwen_rag", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": "1, 9"}
+{"q": 162, "method": "qwen_rag", "type": "wrong_detail", "title": "Spirited Away", "rank": 1, "info": "1, 3, 4, 7, 5"}
+{"q": 163, "method": "qwen_rag", "type": "vibe", "title": "Spirited Away", "rank": null, "info": "1"}
+{"q": 164, "method": "qwen_rag", "type": "precise", "title": "3 Idiots", "rank": 1, "info": "1, 3, 2"}
+{"q": 165, "method": "qwen_rag", "type": "no_names", "title": "3 Idiots", "rank": 4, "info": "1, 6, 7, 2, 4"}
+{"q": 166, "method": "qwen_rag", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": "3, 1, 4, 5, 9"}
+{"q": 167, "method": "qwen_rag", "type": "vibe", "title": "3 Idiots", "rank": null, "info": "2, 3, 5, 1, 9"}
+{"q": 168, "method": "qwen_rag", "type": "precise", "title": "Train to Busan", "rank": 1, "info": "1, 4, 9, 3, 2"}
+{"q": 169, "method": "qwen_rag", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": "1, 2, 4, 6, 9"}
+{"q": 170, "method": "qwen_rag", "type": "wrong_detail", "title": "Train to Busan", "rank": 1, "info": "2, 1, 3, 4, 6"}
+{"q": 171, "method": "qwen_rag", "type": "vibe", "title": "Train to Busan", "rank": 2, "info": "4, 9, 2, 1, 8"}
+{"q": 172, "method": "qwen_rag", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": "1, 3, 2, 5, 4"}
+{"q": 173, "method": "qwen_rag", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": "1, 3, 10"}
+{"q": 174, "method": "qwen_rag", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": "1, 3, 7, 2, 4"}
+{"q": 175, "method": "qwen_rag", "type": "vibe", "title": "Kung Fu Panda", "rank": 1, "info": "2, 1, 4, 7, 5"}
+{"q": 176, "method": "qwen_rag", "type": "precise", "title": "Die Hard", "rank": 1, "info": "1, 3, 2, 4, 9"}
+{"q": 177, "method": "qwen_rag", "type": "no_names", "title": "Die Hard", "rank": 2, "info": "7, 9"}
+{"q": 178, "method": "qwen_rag", "type": "wrong_detail", "title": "Die Hard", "rank": 1, "info": "5, 10, 3, 2, 4"}
+{"q": 179, "method": "qwen_rag", "type": "vibe", "title": "Die Hard", "rank": null, "info": "4, 1, 3, 5, 2"}
+{"q": 180, "method": "qwen_rag", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 181, "method": "qwen_rag", "type": "no_names", "title": "Ghostbusters", "rank": null, "info": "1, 2, 9"}
+{"q": 182, "method": "qwen_rag", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": "1, 7, 10"}
+{"q": 183, "method": "qwen_rag", "type": "vibe", "title": "Ghostbusters", "rank": 1, "info": "1, 3, 8, 9, 10"}
+{"q": 184, "method": "qwen_rag", "type": "precise", "title": "The Terminator", "rank": 1, "info": "1, 4, 2, 3, 5"}
+{"q": 185, "method": "qwen_rag", "type": "no_names", "title": "The Terminator", "rank": 1, "info": "2, 1, 7"}
+{"q": 186, "method": "qwen_rag", "type": "wrong_detail", "title": "The Terminator", "rank": 3, "info": "3, 1, 10, 2, 4"}
+{"q": 187, "method": "qwen_rag", "type": "vibe", "title": "The Terminator", "rank": null, "info": "6, 10"}
+{"q": 188, "method": "qwen_rag", "type": "precise", "title": "Big Hero 6", "rank": 1, "info": "1, 2"}
+{"q": 189, "method": "qwen_rag", "type": "no_names", "title": "Big Hero 6", "rank": 1, "info": "1, 4, 7, 1"}
+{"q": 190, "method": "qwen_rag", "type": "wrong_detail", "title": "Big Hero 6", "rank": 1, "info": "1, 8"}
+{"q": 191, "method": "qwen_rag", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": "1"}
+{"q": 192, "method": "qwen_rag", "type": "precise", "title": "Taken", "rank": 1, "info": "1, 10, 2, 3, 4"}
+{"q": 193, "method": "qwen_rag", "type": "no_names", "title": "Taken", "rank": 1, "info": "9, 10, 1, 4, 5"}
+{"q": 194, "method": "qwen_rag", "type": "wrong_detail", "title": "Taken", "rank": null, "info": "4, 8, 1, 7, 2"}
+{"q": 195, "method": "qwen_rag", "type": "vibe", "title": "Taken", "rank": null, "info": "3, 2"}
+{"q": 196, "method": "qwen_rag", "type": "precise", "title": "Edward Scissorhands", "rank": 1, "info": "1, 8, 9, 1, 3"}
+{"q": 197, "method": "qwen_rag", "type": "no_names", "title": "Edward Scissorhands", "rank": 1, "info": "1, 2, 9, 4, 3"}
+{"q": 198, "method": "qwen_rag", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": 1, "info": "10, 6"}
+{"q": 199, "method": "qwen_rag", "type": "vibe", "title": "Edward Scissorhands", "rank": 1, "info": "1, 2, 6"}
+{"q": 0, "method": "guess_then_search", "type": "precise", "title": "Titanic", "rank": 1, "info": "guess"}
+{"q": 1, "method": "guess_then_search", "type": "no_names", "title": "Titanic", "rank": 1, "info": "guess"}
+{"q": 2, "method": "guess_then_search", "type": "wrong_detail", "title": "Titanic", "rank": 1, "info": "guess"}
+{"q": 3, "method": "guess_then_search", "type": "vibe", "title": "Titanic", "rank": null, "info": "guess"}
+{"q": 4, "method": "guess_then_search", "type": "precise", "title": "Jurassic Park", "rank": 1, "info": "guess"}
+{"q": 5, "method": "guess_then_search", "type": "no_names", "title": "Jurassic Park", "rank": 1, "info": "guess"}
+{"q": 6, "method": "guess_then_search", "type": "wrong_detail", "title": "Jurassic Park", "rank": 1, "info": "guess"}
+{"q": 7, "method": "guess_then_search", "type": "vibe", "title": "Jurassic Park", "rank": 1, "info": "guess"}
+{"q": 8, "method": "guess_then_search", "type": "precise", "title": "The Matrix", "rank": 1, "info": "guess"}
+{"q": 9, "method": "guess_then_search", "type": "no_names", "title": "The Matrix", "rank": null, "info": "guess"}
+{"q": 10, "method": "guess_then_search", "type": "wrong_detail", "title": "The Matrix", "rank": null, "info": "guess"}
+{"q": 11, "method": "guess_then_search", "type": "vibe", "title": "The Matrix", "rank": 1, "info": "guess"}
+{"q": 12, "method": "guess_then_search", "type": "precise", "title": "Toy Story", "rank": null, "info": "guess"}
+{"q": 13, "method": "guess_then_search", "type": "no_names", "title": "Toy Story", "rank": 1, "info": "guess"}
+{"q": 14, "method": "guess_then_search", "type": "wrong_detail", "title": "Toy Story", "rank": 1, "info": "guess"}
+{"q": 15, "method": "guess_then_search", "type": "vibe", "title": "Toy Story", "rank": 1, "info": "guess"}
+{"q": 16, "method": "guess_then_search", "type": "precise", "title": "The Lion King", "rank": 1, "info": "guess"}
+{"q": 17, "method": "guess_then_search", "type": "no_names", "title": "The Lion King", "rank": 1, "info": "guess"}
+{"q": 18, "method": "guess_then_search", "type": "wrong_detail", "title": "The Lion King", "rank": null, "info": "guess"}
+{"q": 19, "method": "guess_then_search", "type": "vibe", "title": "The Lion King", "rank": 1, "info": "guess"}
+{"q": 20, "method": "guess_then_search", "type": "precise", "title": "Finding Nemo", "rank": 1, "info": "guess"}
+{"q": 21, "method": "guess_then_search", "type": "no_names", "title": "Finding Nemo", "rank": null, "info": "search"}
+{"q": 22, "method": "guess_then_search", "type": "wrong_detail", "title": "Finding Nemo", "rank": null, "info": "search"}
+{"q": 23, "method": "guess_then_search", "type": "vibe", "title": "Finding Nemo", "rank": 1, "info": "guess"}
+{"q": 24, "method": "guess_then_search", "type": "precise", "title": "Jaws", "rank": 1, "info": "guess"}
+{"q": 25, "method": "guess_then_search", "type": "no_names", "title": "Jaws", "rank": 1, "info": "guess"}
+{"q": 26, "method": "guess_then_search", "type": "wrong_detail", "title": "Jaws", "rank": 1, "info": "guess"}
+{"q": 27, "method": "guess_then_search", "type": "vibe", "title": "Jaws", "rank": null, "info": "guess"}
+{"q": 28, "method": "guess_then_search", "type": "precise", "title": "Back to the Future", "rank": 1, "info": "guess"}
+{"q": 29, "method": "guess_then_search", "type": "no_names", "title": "Back to the Future", "rank": 1, "info": "guess"}
+{"q": 30, "method": "guess_then_search", "type": "wrong_detail", "title": "Back to the Future", "rank": 1, "info": "guess"}
+{"q": 31, "method": "guess_then_search", "type": "vibe", "title": "Back to the Future", "rank": 1, "info": "guess"}
+{"q": 32, "method": "guess_then_search", "type": "precise", "title": "Groundhog Day", "rank": null, "info": "guess"}
+{"q": 33, "method": "guess_then_search", "type": "no_names", "title": "Groundhog Day", "rank": 1, "info": "guess"}
+{"q": 34, "method": "guess_then_search", "type": "wrong_detail", "title": "Groundhog Day", "rank": 1, "info": "guess"}
+{"q": 35, "method": "guess_then_search", "type": "vibe", "title": "Groundhog Day", "rank": null, "info": "guess"}
+{"q": 36, "method": "guess_then_search", "type": "precise", "title": "The Shawshank Redemption", "rank": 1, "info": "guess"}
+{"q": 37, "method": "guess_then_search", "type": "no_names", "title": "The Shawshank Redemption", "rank": 1, "info": "guess"}
+{"q": 38, "method": "guess_then_search", "type": "wrong_detail", "title": "The Shawshank Redemption", "rank": 1, "info": "guess"}
+{"q": 39, "method": "guess_then_search", "type": "vibe", "title": "The Shawshank Redemption", "rank": null, "info": "search"}
+{"q": 40, "method": "guess_then_search", "type": "precise", "title": "Forrest Gump", "rank": 1, "info": "guess"}
+{"q": 41, "method": "guess_then_search", "type": "no_names", "title": "Forrest Gump", "rank": null, "info": "guess"}
+{"q": 42, "method": "guess_then_search", "type": "wrong_detail", "title": "Forrest Gump", "rank": null, "info": "search"}
+{"q": 43, "method": "guess_then_search", "type": "vibe", "title": "Forrest Gump", "rank": null, "info": "guess"}
+{"q": 44, "method": "guess_then_search", "type": "precise", "title": "Inception", "rank": 1, "info": "guess"}
+{"q": 45, "method": "guess_then_search", "type": "no_names", "title": "Inception", "rank": 1, "info": "guess"}
+{"q": 46, "method": "guess_then_search", "type": "wrong_detail", "title": "Inception", "rank": 1, "info": "guess"}
+{"q": 47, "method": "guess_then_search", "type": "vibe", "title": "Inception", "rank": null, "info": "guess"}
+{"q": 48, "method": "guess_then_search", "type": "precise", "title": "Avatar", "rank": 1, "info": "guess"}
+{"q": 49, "method": "guess_then_search", "type": "no_names", "title": "Avatar", "rank": null, "info": "search"}
+{"q": 50, "method": "guess_then_search", "type": "wrong_detail", "title": "Avatar", "rank": null, "info": "guess"}
+{"q": 51, "method": "guess_then_search", "type": "vibe", "title": "Avatar", "rank": null, "info": "guess"}
+{"q": 52, "method": "guess_then_search", "type": "precise", "title": "The Godfather", "rank": 1, "info": "guess"}
+{"q": 53, "method": "guess_then_search", "type": "no_names", "title": "The Godfather", "rank": null, "info": "search"}
+{"q": 54, "method": "guess_then_search", "type": "wrong_detail", "title": "The Godfather", "rank": null, "info": "search"}
+{"q": 55, "method": "guess_then_search", "type": "vibe", "title": "The Godfather", "rank": null, "info": "guess"}
+{"q": 56, "method": "guess_then_search", "type": "precise", "title": "Home Alone", "rank": 1, "info": "guess"}
+{"q": 57, "method": "guess_then_search", "type": "no_names", "title": "Home Alone", "rank": 1, "info": "search"}
+{"q": 58, "method": "guess_then_search", "type": "wrong_detail", "title": "Home Alone", "rank": null, "info": "search"}
+{"q": 59, "method": "guess_then_search", "type": "vibe", "title": "Home Alone", "rank": null, "info": "guess"}
+{"q": 60, "method": "guess_then_search", "type": "precise", "title": "Up", "rank": 1, "info": "guess"}
+{"q": 61, "method": "guess_then_search", "type": "no_names", "title": "Up", "rank": 1, "info": "guess"}
+{"q": 62, "method": "guess_then_search", "type": "wrong_detail", "title": "Up", "rank": 1, "info": "guess"}
+{"q": 63, "method": "guess_then_search", "type": "vibe", "title": "Up", "rank": 1, "info": "guess"}
+{"q": 64, "method": "guess_then_search", "type": "precise", "title": "Frozen", "rank": 1, "info": "guess"}
+{"q": 65, "method": "guess_then_search", "type": "no_names", "title": "Frozen", "rank": 1, "info": "guess"}
+{"q": 66, "method": "guess_then_search", "type": "wrong_detail", "title": "Frozen", "rank": 1, "info": "guess"}
+{"q": 67, "method": "guess_then_search", "type": "vibe", "title": "Frozen", "rank": 1, "info": "guess"}
+{"q": 68, "method": "guess_then_search", "type": "precise", "title": "The Silence of the Lambs", "rank": 1, "info": "guess"}
+{"q": 69, "method": "guess_then_search", "type": "no_names", "title": "The Silence of the Lambs", "rank": 1, "info": "guess"}
+{"q": 70, "method": "guess_then_search", "type": "wrong_detail", "title": "The Silence of the Lambs", "rank": 1, "info": "guess"}
+{"q": 71, "method": "guess_then_search", "type": "vibe", "title": "The Silence of the Lambs", "rank": 1, "info": "guess"}
+{"q": 72, "method": "guess_then_search", "type": "precise", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "guess"}
+{"q": 73, "method": "guess_then_search", "type": "no_names", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "search"}
+{"q": 74, "method": "guess_then_search", "type": "wrong_detail", "title": "E.T. the Extra-Terrestrial", "rank": null, "info": "guess"}
+{"q": 75, "method": "guess_then_search", "type": "vibe", "title": "E.T. the Extra-Terrestrial", "rank": 1, "info": "guess"}
+{"q": 76, "method": "guess_then_search", "type": "precise", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "guess"}
+{"q": 77, "method": "guess_then_search", "type": "no_names", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "guess"}
+{"q": 78, "method": "guess_then_search", "type": "wrong_detail", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": null, "info": "guess"}
+{"q": 79, "method": "guess_then_search", "type": "vibe", "title": "Star Wars Episode IV: A New Hope (aka Star Wars)", "rank": 1, "info": "guess"}
+{"q": 80, "method": "guess_then_search", "type": "precise", "title": "The Wizard of Oz", "rank": 1, "info": "guess"}
+{"q": 81, "method": "guess_then_search", "type": "no_names", "title": "The Wizard of Oz", "rank": 1, "info": "guess"}
+{"q": 82, "method": "guess_then_search", "type": "wrong_detail", "title": "The Wizard of Oz", "rank": 1, "info": "guess"}
+{"q": 83, "method": "guess_then_search", "type": "vibe", "title": "The Wizard of Oz", "rank": 1, "info": "guess"}
+{"q": 84, "method": "guess_then_search", "type": "precise", "title": "Psycho", "rank": 1, "info": "guess"}
+{"q": 85, "method": "guess_then_search", "type": "no_names", "title": "Psycho", "rank": 1, "info": "search"}
+{"q": 86, "method": "guess_then_search", "type": "wrong_detail", "title": "Psycho", "rank": 1, "info": "search"}
+{"q": 87, "method": "guess_then_search", "type": "vibe", "title": "Psycho", "rank": null, "info": "guess"}
+{"q": 88, "method": "guess_then_search", "type": "precise", "title": "Ratatouille", "rank": 1, "info": "search"}
+{"q": 89, "method": "guess_then_search", "type": "no_names", "title": "Ratatouille", "rank": 1, "info": "search"}
+{"q": 90, "method": "guess_then_search", "type": "wrong_detail", "title": "Ratatouille", "rank": 1, "info": "search"}
+{"q": 91, "method": "guess_then_search", "type": "vibe", "title": "Ratatouille", "rank": null, "info": "search"}
+{"q": 92, "method": "guess_then_search", "type": "precise", "title": "WALL-E", "rank": null, "info": "guess"}
+{"q": 93, "method": "guess_then_search", "type": "no_names", "title": "WALL-E", "rank": null, "info": "guess"}
+{"q": 94, "method": "guess_then_search", "type": "wrong_detail", "title": "WALL-E", "rank": null, "info": "guess"}
+{"q": 95, "method": "guess_then_search", "type": "vibe", "title": "WALL-E", "rank": null, "info": "guess"}
+{"q": 96, "method": "guess_then_search", "type": "precise", "title": "The Sixth Sense", "rank": 1, "info": "guess"}
+{"q": 97, "method": "guess_then_search", "type": "no_names", "title": "The Sixth Sense", "rank": null, "info": "guess"}
+{"q": 98, "method": "guess_then_search", "type": "wrong_detail", "title": "The Sixth Sense", "rank": 1, "info": "guess"}
+{"q": 99, "method": "guess_then_search", "type": "vibe", "title": "The Sixth Sense", "rank": 1, "info": "guess"}
+{"q": 100, "method": "guess_then_search", "type": "precise", "title": "Gravity", "rank": 1, "info": "search"}
+{"q": 101, "method": "guess_then_search", "type": "no_names", "title": "Gravity", "rank": null, "info": "search"}
+{"q": 102, "method": "guess_then_search", "type": "wrong_detail", "title": "Gravity", "rank": null, "info": "guess"}
+{"q": 103, "method": "guess_then_search", "type": "vibe", "title": "Gravity", "rank": 1, "info": "guess"}
+{"q": 104, "method": "guess_then_search", "type": "precise", "title": "The Truman Show", "rank": 1, "info": "guess"}
+{"q": 105, "method": "guess_then_search", "type": "no_names", "title": "The Truman Show", "rank": 1, "info": "guess"}
+{"q": 106, "method": "guess_then_search", "type": "wrong_detail", "title": "The Truman Show", "rank": 1, "info": "guess"}
+{"q": 107, "method": "guess_then_search", "type": "vibe", "title": "The Truman Show", "rank": null, "info": "guess"}
+{"q": 108, "method": "guess_then_search", "type": "precise", "title": "Cast Away", "rank": 1, "info": "guess"}
+{"q": 109, "method": "guess_then_search", "type": "no_names", "title": "Cast Away", "rank": null, "info": "guess"}
+{"q": 110, "method": "guess_then_search", "type": "wrong_detail", "title": "Cast Away", "rank": null, "info": "guess"}
+{"q": 111, "method": "guess_then_search", "type": "vibe", "title": "Cast Away", "rank": null, "info": "guess"}
+{"q": 112, "method": "guess_then_search", "type": "precise", "title": "Interstellar", "rank": 1, "info": "guess"}
+{"q": 113, "method": "guess_then_search", "type": "no_names", "title": "Interstellar", "rank": 1, "info": "search"}
+{"q": 114, "method": "guess_then_search", "type": "wrong_detail", "title": "Interstellar", "rank": null, "info": "search"}
+{"q": 115, "method": "guess_then_search", "type": "vibe", "title": "Interstellar", "rank": 1, "info": "guess"}
+{"q": 116, "method": "guess_then_search", "type": "precise", "title": "Shrek", "rank": 1, "info": "guess"}
+{"q": 117, "method": "guess_then_search", "type": "no_names", "title": "Shrek", "rank": null, "info": "guess"}
+{"q": 118, "method": "guess_then_search", "type": "wrong_detail", "title": "Shrek", "rank": null, "info": "guess"}
+{"q": 119, "method": "guess_then_search", "type": "vibe", "title": "Shrek", "rank": 1, "info": "guess"}
+{"q": 120, "method": "guess_then_search", "type": "precise", "title": "The Dark Knight", "rank": 1, "info": "guess"}
+{"q": 121, "method": "guess_then_search", "type": "no_names", "title": "The Dark Knight", "rank": null, "info": "search"}
+{"q": 122, "method": "guess_then_search", "type": "wrong_detail", "title": "The Dark Knight", "rank": null, "info": "search"}
+{"q": 123, "method": "guess_then_search", "type": "vibe", "title": "The Dark Knight", "rank": null, "info": "guess"}
+{"q": 124, "method": "guess_then_search", "type": "precise", "title": "Mean Girls", "rank": 1, "info": "guess"}
+{"q": 125, "method": "guess_then_search", "type": "no_names", "title": "Mean Girls", "rank": null, "info": "guess"}
+{"q": 126, "method": "guess_then_search", "type": "wrong_detail", "title": "Mean Girls", "rank": null, "info": "guess"}
+{"q": 127, "method": "guess_then_search", "type": "vibe", "title": "Mean Girls", "rank": null, "info": "search"}
+{"q": 128, "method": "guess_then_search", "type": "precise", "title": "The Hunger Games", "rank": 1, "info": "guess"}
+{"q": 129, "method": "guess_then_search", "type": "no_names", "title": "The Hunger Games", "rank": 1, "info": "guess"}
+{"q": 130, "method": "guess_then_search", "type": "wrong_detail", "title": "The Hunger Games", "rank": 1, "info": "guess"}
+{"q": 131, "method": "guess_then_search", "type": "vibe", "title": "The Hunger Games", "rank": null, "info": "guess"}
+{"q": 132, "method": "guess_then_search", "type": "precise", "title": "Gladiator", "rank": 1, "info": "guess"}
+{"q": 133, "method": "guess_then_search", "type": "no_names", "title": "Gladiator", "rank": 1, "info": "guess"}
+{"q": 134, "method": "guess_then_search", "type": "wrong_detail", "title": "Gladiator", "rank": 1, "info": "guess"}
+{"q": 135, "method": "guess_then_search", "type": "vibe", "title": "Gladiator", "rank": 1, "info": "guess"}
+{"q": 136, "method": "guess_then_search", "type": "precise", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": 1, "info": "search"}
+{"q": 137, "method": "guess_then_search", "type": "no_names", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "guess"}
+{"q": 138, "method": "guess_then_search", "type": "wrong_detail", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "guess"}
+{"q": 139, "method": "guess_then_search", "type": "vibe", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "rank": null, "info": "guess"}
+{"q": 140, "method": "guess_then_search", "type": "precise", "title": "Monsters, Inc.", "rank": null, "info": "guess"}
+{"q": 141, "method": "guess_then_search", "type": "no_names", "title": "Monsters, Inc.", "rank": 1, "info": "guess"}
+{"q": 142, "method": "guess_then_search", "type": "wrong_detail", "title": "Monsters, Inc.", "rank": null, "info": "guess"}
+{"q": 143, "method": "guess_then_search", "type": "vibe", "title": "Monsters, Inc.", "rank": null, "info": "guess"}
+{"q": 144, "method": "guess_then_search", "type": "precise", "title": "Inside Out", "rank": 1, "info": "guess"}
+{"q": 145, "method": "guess_then_search", "type": "no_names", "title": "Inside Out", "rank": 1, "info": "guess"}
+{"q": 146, "method": "guess_then_search", "type": "wrong_detail", "title": "Inside Out", "rank": null, "info": "guess"}
+{"q": 147, "method": "guess_then_search", "type": "vibe", "title": "Inside Out", "rank": 1, "info": "guess"}
+{"q": 148, "method": "guess_then_search", "type": "precise", "title": "Mad Max: Fury Road", "rank": 1, "info": "guess"}
+{"q": 149, "method": "guess_then_search", "type": "no_names", "title": "Mad Max: Fury Road", "rank": 1, "info": "guess"}
+{"q": 150, "method": "guess_then_search", "type": "wrong_detail", "title": "Mad Max: Fury Road", "rank": 1, "info": "guess"}
+{"q": 151, "method": "guess_then_search", "type": "vibe", "title": "Mad Max: Fury Road", "rank": 1, "info": "guess"}
+{"q": 152, "method": "guess_then_search", "type": "precise", "title": "The Martian", "rank": 1, "info": "guess"}
+{"q": 153, "method": "guess_then_search", "type": "no_names", "title": "The Martian", "rank": 1, "info": "guess"}
+{"q": 154, "method": "guess_then_search", "type": "wrong_detail", "title": "The Martian", "rank": null, "info": "guess"}
+{"q": 155, "method": "guess_then_search", "type": "vibe", "title": "The Martian", "rank": null, "info": "search"}
+{"q": 156, "method": "guess_then_search", "type": "precise", "title": "Zootopia", "rank": 1, "info": "search"}
+{"q": 157, "method": "guess_then_search", "type": "no_names", "title": "Zootopia", "rank": null, "info": "guess"}
+{"q": 158, "method": "guess_then_search", "type": "wrong_detail", "title": "Zootopia", "rank": null, "info": "search"}
+{"q": 159, "method": "guess_then_search", "type": "vibe", "title": "Zootopia", "rank": null, "info": "guess"}
+{"q": 160, "method": "guess_then_search", "type": "precise", "title": "Spirited Away", "rank": 1, "info": "guess"}
+{"q": 161, "method": "guess_then_search", "type": "no_names", "title": "Spirited Away", "rank": 1, "info": "search"}
+{"q": 162, "method": "guess_then_search", "type": "wrong_detail", "title": "Spirited Away", "rank": null, "info": "guess"}
+{"q": 163, "method": "guess_then_search", "type": "vibe", "title": "Spirited Away", "rank": null, "info": "guess"}
+{"q": 164, "method": "guess_then_search", "type": "precise", "title": "3 Idiots", "rank": null, "info": "guess"}
+{"q": 165, "method": "guess_then_search", "type": "no_names", "title": "3 Idiots", "rank": null, "info": "guess"}
+{"q": 166, "method": "guess_then_search", "type": "wrong_detail", "title": "3 Idiots", "rank": null, "info": "guess"}
+{"q": 167, "method": "guess_then_search", "type": "vibe", "title": "3 Idiots", "rank": null, "info": "guess"}
+{"q": 168, "method": "guess_then_search", "type": "precise", "title": "Train to Busan", "rank": 1, "info": "guess"}
+{"q": 169, "method": "guess_then_search", "type": "no_names", "title": "Train to Busan", "rank": 1, "info": "search"}
+{"q": 170, "method": "guess_then_search", "type": "wrong_detail", "title": "Train to Busan", "rank": null, "info": "search"}
+{"q": 171, "method": "guess_then_search", "type": "vibe", "title": "Train to Busan", "rank": 1, "info": "guess"}
+{"q": 172, "method": "guess_then_search", "type": "precise", "title": "Kung Fu Panda", "rank": 1, "info": "guess"}
+{"q": 173, "method": "guess_then_search", "type": "no_names", "title": "Kung Fu Panda", "rank": 1, "info": "guess"}
+{"q": 174, "method": "guess_then_search", "type": "wrong_detail", "title": "Kung Fu Panda", "rank": 1, "info": "guess"}
+{"q": 175, "method": "guess_then_search", "type": "vibe", "title": "Kung Fu Panda", "rank": null, "info": "guess"}
+{"q": 176, "method": "guess_then_search", "type": "precise", "title": "Die Hard", "rank": 1, "info": "guess"}
+{"q": 177, "method": "guess_then_search", "type": "no_names", "title": "Die Hard", "rank": null, "info": "search"}
+{"q": 178, "method": "guess_then_search", "type": "wrong_detail", "title": "Die Hard", "rank": null, "info": "guess"}
+{"q": 179, "method": "guess_then_search", "type": "vibe", "title": "Die Hard", "rank": null, "info": "guess"}
+{"q": 180, "method": "guess_then_search", "type": "precise", "title": "Ghostbusters", "rank": 1, "info": "guess"}
+{"q": 181, "method": "guess_then_search", "type": "no_names", "title": "Ghostbusters", "rank": null, "info": "guess"}
+{"q": 182, "method": "guess_then_search", "type": "wrong_detail", "title": "Ghostbusters", "rank": null, "info": "guess"}
+{"q": 183, "method": "guess_then_search", "type": "vibe", "title": "Ghostbusters", "rank": null, "info": "guess"}
+{"q": 184, "method": "guess_then_search", "type": "precise", "title": "The Terminator", "rank": null, "info": "guess"}
+{"q": 185, "method": "guess_then_search", "type": "no_names", "title": "The Terminator", "rank": null, "info": "guess"}
+{"q": 186, "method": "guess_then_search", "type": "wrong_detail", "title": "The Terminator", "rank": null, "info": "guess"}
+{"q": 187, "method": "guess_then_search", "type": "vibe", "title": "The Terminator", "rank": null, "info": "guess"}
+{"q": 188, "method": "guess_then_search", "type": "precise", "title": "Big Hero 6", "rank": 1, "info": "search"}
+{"q": 189, "method": "guess_then_search", "type": "no_names", "title": "Big Hero 6", "rank": 1, "info": "search"}
+{"q": 190, "method": "guess_then_search", "type": "wrong_detail", "title": "Big Hero 6", "rank": 1, "info": "search"}
+{"q": 191, "method": "guess_then_search", "type": "vibe", "title": "Big Hero 6", "rank": null, "info": "guess"}
+{"q": 192, "method": "guess_then_search", "type": "precise", "title": "Taken", "rank": 1, "info": "guess"}
+{"q": 193, "method": "guess_then_search", "type": "no_names", "title": "Taken", "rank": null, "info": "guess"}
+{"q": 194, "method": "guess_then_search", "type": "wrong_detail", "title": "Taken", "rank": 1, "info": "guess"}
+{"q": 195, "method": "guess_then_search", "type": "vibe", "title": "Taken", "rank": null, "info": "guess"}
+{"q": 196, "method": "guess_then_search", "type": "precise", "title": "Edward Scissorhands", "rank": null, "info": "guess"}
+{"q": 197, "method": "guess_then_search", "type": "no_names", "title": "Edward Scissorhands", "rank": 1, "info": "search"}
+{"q": 198, "method": "guess_then_search", "type": "wrong_detail", "title": "Edward Scissorhands", "rank": null, "info": "search"}
+{"q": 199, "method": "guess_then_search", "type": "vibe", "title": "Edward Scissorhands", "rank": null, "info": "guess"}
