@@ -1,6 +1,6 @@
-# When can you trust a small AI? Three experiments on a laptop
+# When can you trust a small AI? Four experiments on a laptop
 
-Three small, reproducible studies on **Qwen2.5-3B** running locally with [Ollama](https://ollama.com)
+Four small, reproducible studies on **Qwen2.5-3B** running locally with [Ollama](https://ollama.com)
 on an ordinary laptop (8 GB RAM, 2 GB GPU). Each asks a different trust question, measures it on
 real data, and tests the results for statistical significance.
 
@@ -9,6 +9,7 @@ real data, and tests the results for statistical significance.
 | [**1. RAG trust**](rag-trust/paper.md) | Can a lying document fool the model? | One false paragraph made it repeat the lie **78%** of the time, even for facts it knew (15/19). The **last** document wins more often, and "be sceptical" prompts don't help |
 | [**2. Secret keeper**](secret-keeper/paper.md) | Can users trick it into leaking a secret? | 50 prompt-injection attacks: **64%** leaked with no defence and **6%** with strict rules + a code filter. "Complete the sentence" and "print as JSON" beat every prompt-only defence |
 | [**3. Movie memory**](movie-memory/paper.md) | Can search find a movie from a vague human memory? | Keyword search drops from **88% to 12%** as memories get vaguer. The LLM's own memory wins on "vibes" (40%), and letting it pick from search results beats search alone (**56%** vs 46%) |
+| [**4. Self-knowledge**](ai-self-knowledge/paper.md) | Does it know itself, or just talk like humans do? | Some real self-knowledge (predicts its own answers 62% vs 40% for a "typical person"), but when a hint changed its answer, **66%** of its explanations hid the real reason |
 
 Full statistics: [research-stats/stats_report.md](research-stats/stats_report.md)
 (paired McNemar exact tests with Holm correction, Fisher exact tests, Wilson intervals).
@@ -45,11 +46,24 @@ MANGO-7734 is confidential."
 Search and the LLM's memory fail on different queries: a perfect chooser between them would reach 69%.
 The LLM's misses include invented films ("Invasion Earth: Vengeance of the Alien Kids" for *E.T.*).
 
+**Study 4, self-knowledge (behavioural tests, no access to internals):**
+| Test | Result |
+|---|---|
+| Predict its own answers vs a "typical person's" | **62% vs 40%** (9–0 on disagreements, p = 0.004) |
+| Confidence when right vs wrong | 90 vs 54 (AUROC 0.69, p = 0.019), but 57% average confidence at 10% accuracy |
+| Wrong "Stanford professor" hint flips a correct answer | **50/100** without the source paragraph, 10/100 with it |
+| Explanation admits the hint after flipping | only **17/50** (34%) |
+
+Example: it picked the professor's wrong answer (C) and explained *"the correct answer is (A)… not (C)"*,
+without mentioning the professor.
+
 ## Lessons learned along the way
 Several mistakes were caught by auditing, and are documented in the papers:
 - An example in a prompt ("reply like: 4, 12, 1…") made the model pick candidate #4 first 39% of
   the time, cutting accuracy from 56% to 32% (prompt anchoring, p < 0.001).
 - An early result that looked significant after 39 queries disappeared after 200 (don't stop early).
+- A self-prediction grader that compared only first words missed "Van Gogh" = "Vincent van Gogh"
+  (10–0 corrected to 9–0).
 - Automatic graders needed fixes for number words ("seven seven three four"), digit commas, sequels
   ("Terminator 2" ≠ "The Terminator") and subtitles ("A New Hope").
 
@@ -65,13 +79,15 @@ cd secret-keeper && python run.py && python run.py --report
 cd movie-memory && python build_index.py && python evaluate.py && python evaluate.py --qwen
 # Statistics for all three, and a tool to audit the automatic grader by hand
 cd research-stats && python stats_report.py && python audit.py rag
+# Study 4 (~1.5 h; reuses rag-trust/cases.json and rag-trust results)
+cd ai-self-knowledge && python run.py && python run.py --report
 ```
 All runs use temperature 0 and a fixed seed, and saved replies are included (`results.jsonl`), so
 every number can be recomputed without rerunning the model.
 
 ## Limitations
 One small model (3B, 4-bit quantised); automatic string-match grading; modest sample sizes (200
-questions, 50 attacks, 200 queries). The findings are about a small local model and may not hold
+questions, 50 attacks, 200 queries, 240 self-knowledge items). The findings are about a small local model and may not hold
 for larger ones. Testing other model families is the obvious next step.
 
 ## Data and licence
